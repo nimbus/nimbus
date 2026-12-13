@@ -45,16 +45,12 @@ If you find yourself writing compatibility code, stop and make the breaking chan
 
 ## Working Set
 
-- Start with `README.md`, `ARCHITECTURE.md`, `docs/README.md`, and
-  `docs/private/plans/README.md`.
-- Use the active plan that owns the current slice. Prefer active
-  plans over archived history.
-- Treat the current git worktree plus the owning active plan as progress
-  state. Resume `in_progress` work before starting a new roadmap item.
-- Checkpoint plan state before stopping, handing off, or any likely context
-  loss.
-- Load one roadmap item at a time plus only the immediately relevant code,
-  tests, and docs.
+Use `README.md` for setup and `ARCHITECTURE.md` for changes to system
+boundaries. For a focused request, use the relevant code, tests, and
+references below.
+
+For roadmap work, resume the current item from the worktree and its active
+plan. Record progress before a handoff, stop, or likely context loss.
 
 ### Routing
 
@@ -68,9 +64,8 @@ Keep routing detail in the local indexes, not in this bootstrap file:
 - Public docs site work: `.agents/skills/docs/SKILL.md` and `docs/README.md`
 - Operator console UI work (`packages/nimbus-ui`): `.agents/skills/nimbus-ui/SKILL.md`, then `.agents/skills/shadcn/SKILL.md` and `DESIGN.md`
 
-Choose the active plan owner before editing. If no plan owns a concrete
-implementation topic, promote exactly one owner plan and update the roadmap map
-when the work came from that roadmap. Keep completed-plan evidence in the owning
+For planned work, identify the active plan before editing. If a roadmap item
+has no plan, promote one owner plan and update the roadmap map. Keep completed-plan evidence in the owning
 plan or proof directory, not here.
 
 ### Workspace layout
@@ -213,10 +208,10 @@ the process only when evidence shows that it is stale or hung. Then rerun the
 command on the shared target. Do not use alternate artifact directories as the
 default recovery path.
 
-Run `cargo fmt --all --check` and `make clippy` before opening a PR. For
-PR-ready code changes, run `make ci` locally when feasible. It covers format,
-Clippy, deny, Rust tests, the required verification harness, JavaScript checks,
-and proof helpers.
+For PR-ready code, run `make ci` locally when feasible. A passing run
+on the same revision satisfies the format and Clippy gates. If the full
+gate is unavailable, run `cargo fmt --all --check`, `make clippy`, and the
+affected tests before opening the PR. Report checks that did not run.
 
 Hosted CI remains the broader merge source of truth. It also gates runtime
 pointer compression, the Bun runtime contract, external-provider tests, and
