@@ -1242,13 +1242,13 @@ fn node_runtime_profiles_follow_lts_registry_targets() {
         (
             OperatorRuntimeProfile::Node24,
             nimbus_runtime::RuntimeCompatibilityTarget::Node24,
-            nimbus_runtime::RuntimeNodeSupportPhase::ActiveLts,
+            nimbus_runtime::RuntimeNodeSupportPhase::MaintenanceLts,
             true,
         ),
         (
             OperatorRuntimeProfile::Node26,
             nimbus_runtime::RuntimeCompatibilityTarget::Node26,
-            nimbus_runtime::RuntimeNodeSupportPhase::CurrentNonLts,
+            nimbus_runtime::RuntimeNodeSupportPhase::ActiveLts,
             false,
         ),
     ] {

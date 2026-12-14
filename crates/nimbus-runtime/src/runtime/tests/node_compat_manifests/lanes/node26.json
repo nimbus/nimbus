@@ -19,7 +19,7 @@
     "selection_command": "python3 scripts/runtime/node/sync.py --lane node26 --upstream-tag v26.15.0 --apply",
     "nimbus_sync_commit": "b8e80b67ce120c797635100be6e864531a65579a",
     "recorded_at": "2026-12-14",
-    "recorded_from": "Official Node tag and test subtree from a local nodejs/node checkout"
+    "recorded_from": "git rev-parse v26.15.0^{} v26.15.0 in the local nodejs/node checkout verified the commit and annotated tag."
   },
   "vendored_fixture_root": "crates/nimbus-runtime/src/runtime/tests/node_compat_fixtures/node26/test",
   "manifest_docs": [

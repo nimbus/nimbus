@@ -102,8 +102,8 @@ export {};
             "globalAliasIsSelf": true,
             "bufferValue": "function",
             "bufferRoundTrip": "hi",
-            "processVersion": "v22.23.2",
-            "nodeVersion": "22.23.2",
+            "processVersion": "v22.24.0",
+            "nodeVersion": "22.24.0",
             "moduleVersion": "127",
             "releaseName": "node",
             "releaseLts": "Jod",
@@ -334,11 +334,11 @@ export {};
     assert_eq!(
         result,
         serde_json::json!({
-            "processVersion": "v26.10.0",
-            "nodeVersion": "26.10.0",
+            "processVersion": "v26.15.0",
+            "nodeVersion": "26.15.0",
             "moduleVersion": "147",
             "releaseName": "node",
-            "releaseLts": null,
+            "releaseLts": "Lithium",
         })
     );
 }

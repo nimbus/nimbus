@@ -60,7 +60,7 @@ fn runtime_node_lts_metadata_is_derived_from_registry() {
             RuntimeCompatibilityTarget::Node22,
             RuntimeCompatibilityTarget::Node24,
         ],
-        "Node20 is EOL legacy and Node26 is Current/non-LTS, so neither is supported LTS"
+        "Only Node22 and Node24 have Nimbus LTS support"
     );
 
     for (
@@ -89,33 +89,33 @@ fn runtime_node_lts_metadata_is_derived_from_registry() {
             RuntimeCompatibilityTarget::Node22,
             22,
             RuntimeNodeSupportPhase::MaintenanceLts,
-            "22.23.2",
-            "v22.23.2",
+            "22.24.0",
+            "v22.24.0",
             Some("Jod"),
             "127",
-            "3.5.7",
+            "3.5.10",
             false,
         ),
         (
             RuntimeCompatibilityTarget::Node24,
             24,
-            RuntimeNodeSupportPhase::ActiveLts,
-            "24.21.0",
-            "v24.21.0",
+            RuntimeNodeSupportPhase::MaintenanceLts,
+            "24.24.0",
+            "v24.24.0",
             Some("Krypton"),
             "137",
-            "3.5.8",
+            "3.5.10",
             true,
         ),
         (
             RuntimeCompatibilityTarget::Node26,
             26,
-            RuntimeNodeSupportPhase::CurrentNonLts,
-            "26.10.0",
-            "v26.10.0",
-            None,
+            RuntimeNodeSupportPhase::ActiveLts,
+            "26.15.0",
+            "v26.15.0",
+            Some("Lithium"),
             "147",
-            "3.5.8",
+            "3.5.10",
             false,
         ),
     ] {
@@ -130,7 +130,8 @@ fn runtime_node_lts_metadata_is_derived_from_registry() {
         assert_eq!(target.node_release_lts_codename(), codename);
         assert_eq!(target.node_module_version(), Some(module_version));
         assert_eq!(target.node_openssl_version(), Some(openssl_version));
-        assert_eq!(target.is_supported_node_lts(), phase.is_supported_lts());
+        assert_eq!(phase.is_supported_lts(), matches!(major, 22 | 24 | 26));
+        assert_eq!(target.is_supported_node_lts(), matches!(major, 22 | 24));
         assert_eq!(metadata.product_default, product_default);
         assert_eq!(
             metadata.runtime_compatibility_target,
@@ -145,7 +146,7 @@ fn runtime_node_lts_metadata_is_derived_from_registry() {
     );
     assert!(
         !RuntimeCompatibilityTarget::Node26.is_supported_node_lts(),
-        "Node26 is selectable as Current/non-LTS but must not be treated as enterprise LTS"
+        "Upstream Active LTS alone must not grant Node26 enterprise support"
     );
     assert!(
         RuntimeCompatibilityTarget::WebStandardIsolate

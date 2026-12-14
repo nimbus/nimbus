@@ -360,19 +360,19 @@ mod tests {
             (
                 "messages:defaultNode",
                 RuntimeCompatibilityTarget::product_default_node_lts_target(),
-                RuntimeNodeSupportPhase::ActiveLts,
+                RuntimeNodeSupportPhase::MaintenanceLts,
                 true,
             ),
             (
                 "messages:activeNode24",
                 RuntimeCompatibilityTarget::Node24,
-                RuntimeNodeSupportPhase::ActiveLts,
+                RuntimeNodeSupportPhase::MaintenanceLts,
                 true,
             ),
             (
                 "messages:currentNode26",
                 RuntimeCompatibilityTarget::Node26,
-                RuntimeNodeSupportPhase::CurrentNonLts,
+                RuntimeNodeSupportPhase::ActiveLts,
                 false,
             ),
         ] {
