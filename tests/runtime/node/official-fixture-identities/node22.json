@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "manifest_kind": "node_official_fixture_identity",
-  "generated_at": "2026-09-01T05:08:57.050284+00:00",
+  "generated_at": "2026-12-14T01:17:21.968866+00:00",
   "lane": "node22",
   "upstream": {
     "repo": "nodejs/node",
-    "tag": "v22.23.2",
-    "commit": "aa4c77582be995286fc6e00aaf530dc7ade102a9",
-    "tag_object": "490a9fef8f8adcda5a95bd6f96035b05cb43fe5b",
+    "tag": "v22.24.0",
+    "commit": "5754ee62fba28312a5b045b28c8007c12431b04e",
+    "tag_object": "603535981f2095fb807efac1b5991f7c0c656e01",
     "fixture_subtree": "test",
     "source_kind": "vendored_official_fixture_corpus"
   },
   "vendored_fixture_root": "crates/nimbus-runtime/src/runtime/tests/node_compat_fixtures/node22/test",
-  "identity_source": "nodejs/node@v22.23.2 via sparse fetch",
-  "entry_count": 9302,
-  "test_file_count": 4762,
+  "identity_source": "nodejs/node@v22.24.0 via /Users/jack/src/github.com/nodejs/node",
+  "entry_count": 9376,
+  "test_file_count": 4827,
   "entries": [
     {
       "path": "README.md",
@@ -1664,7 +1664,7 @@
     {
       "path": "cctest/test_node_crypto.cc",
       "mode": "100644",
-      "oid": "00dd6304b01c8be0584bf35aa76270c2ab6b2f69"
+      "oid": "bf93a51ccc4849411282ed50fa3443a447ad2040"
     },
     {
       "path": "cctest/test_node_crypto_env.cc",
@@ -1740,6 +1740,16 @@
       "path": "client-proxy/test-http-proxy-fetch.mjs",
       "mode": "100644",
       "oid": "35d8c87ea8e54c3281eacafdf1726b0fa27040e3"
+    },
+    {
+      "path": "client-proxy/test-http-proxy-redact-credentials.mjs",
+      "mode": "100644",
+      "oid": "10e95625f7d9939847ab0785b78b97c5dce14522"
+    },
+    {
+      "path": "client-proxy/test-http-proxy-redact-unparsable-url.mjs",
+      "mode": "100644",
+      "oid": "e2e30532c03e935b677dedaa4317e5c99393f65f"
     },
     {
       "path": "client-proxy/test-http-proxy-request-connection-refused.mjs",
@@ -1920,6 +1930,11 @@
       "path": "client-proxy/test-https-proxy-request-proxy-failure-hang-up.mjs",
       "mode": "100644",
       "oid": "302e3b5510c286044e87e7e6f9b81bf185ce43bd"
+    },
+    {
+      "path": "client-proxy/test-https-proxy-request-redact-tunnel-error.mjs",
+      "mode": "100644",
+      "oid": "4a117462515ac1ff0050f69d66a2249d19895389"
     },
     {
       "path": "client-proxy/test-https-proxy-request-server-failure-hang-up.mjs",
@@ -2159,7 +2174,7 @@
     {
       "path": "common/tmpdir.js",
       "mode": "100644",
-      "oid": "d56a733110590dbbb87abe6bde74ae8959714a48"
+      "oid": "4692e162723b810113e9952cb521d8974623e6ee"
     },
     {
       "path": "common/udp.js",
@@ -6824,7 +6839,7 @@
     {
       "path": "fixtures/keys/Makefile",
       "mode": "100644",
-      "oid": "ffb84ec353b10b6daae74a2f102dae0a7eb9ea67"
+      "oid": "cc4dacdc9cb3947c048a120442bce126f8a3cad1"
     },
     {
       "path": "fixtures/keys/agent1-cert.pem",
@@ -7080,6 +7095,11 @@
       "path": "fixtures/keys/ca2-cert.srl",
       "mode": "100644",
       "oid": "b6fe8376fca032e5e4435446f84d3ce32e6e39bb"
+    },
+    {
+      "path": "fixtures/keys/ca2-crl-agent3.pem",
+      "mode": "100644",
+      "oid": "9dcb4568d8a84aed460960a38af39121ed3ebf91"
     },
     {
       "path": "fixtures/keys/ca2-crl.pem",
@@ -7550,6 +7570,16 @@
       "path": "fixtures/keys/legacy.pfx",
       "mode": "100644",
       "oid": "66fa746fa5e573d2e7cded1632863f4294736c97"
+    },
+    {
+      "path": "fixtures/keys/non-canonical-ip-dns-cert.pem",
+      "mode": "100644",
+      "oid": "8d074ee5e15956e3c7d33eecb21d191c34502104"
+    },
+    {
+      "path": "fixtures/keys/non-canonical-ip-dns-key.pem",
+      "mode": "100644",
+      "oid": "a33bd0e277069a984cfe4b89adeb861cc5aa3721"
     },
     {
       "path": "fixtures/keys/non-trusted-intermediate-ca.pem",
@@ -9159,7 +9189,7 @@
     {
       "path": "fixtures/permission/fs-read.js",
       "mode": "100644",
-      "oid": "2e75d57ebd079715503dc90858775aa9766462bd"
+      "oid": "a76e845daca9a578cc30623fe7627890a3273c66"
     },
     {
       "path": "fixtures/permission/fs-symlink-target-write.js",
@@ -9977,6 +10007,11 @@
       "oid": "4dd2aa940247afc572688793a8f731a17857e3d7"
     },
     {
+      "path": "fixtures/snapshot/crypto-random-cache.js",
+      "mode": "100644",
+      "oid": "595e84bea807d006e12031a34d997f215385f435"
+    },
+    {
       "path": "fixtures/snapshot/cwd.js",
       "mode": "100644",
       "oid": "75069d149c17b7ea292ae4a00f48f2beb6638484"
@@ -10200,6 +10235,16 @@
       "path": "fixtures/source-map/extract-url/esm-url-in-string.mjs",
       "mode": "100644",
       "oid": "fcbe35e8788383311099595d333056627fa94144"
+    },
+    {
+      "path": "fixtures/source-map/get-call-sites-function-name-mapped.js",
+      "mode": "100644",
+      "oid": "d400af7f2fb8c907453497559e8e9ff4e0e530d5"
+    },
+    {
+      "path": "fixtures/source-map/get-call-sites-function-name-mapped.map",
+      "mode": "100644",
+      "oid": "de70e4512ffab88dbfdf6ab01748625366eee34e"
     },
     {
       "path": "fixtures/source-map/icu.js",
@@ -13899,7 +13944,7 @@
     {
       "path": "fixtures/tz-version.txt",
       "mode": "100644",
-      "oid": "5d9126009e7f87dabfef0acc7f007f91352c52f8"
+      "oid": "2c2d640a0f1c8bad0a934dec0e7c5b8c8018b85e"
     },
     {
       "path": "fixtures/uncaught-exceptions/callbackify1.js",
@@ -14314,7 +14359,7 @@
     {
       "path": "fixtures/workload/grow-and-set-near-heap-limit.js",
       "mode": "100644",
-      "oid": "62d2c1ffdc5bd436290511617417f459141a9868"
+      "oid": "3c9929912cd6b647185cc86af6894c26db7d05e7"
     },
     {
       "path": "fixtures/workload/grow-worker-and-set-near-heap-limit.js",
@@ -14824,7 +14869,7 @@
     {
       "path": "fixtures/wpt/README.md",
       "mode": "100644",
-      "oid": "36dcccfc31af840e66a282b741ffca7282a7bc46"
+      "oid": "1443e070fce8552716882385081873eb147dcb08"
     },
     {
       "path": "fixtures/wpt/WebCryptoAPI/META.yml",
@@ -22827,6 +22872,11 @@
       "oid": "5490e2ea3e5aedf78779765f06a21e8b6f1ae52f"
     },
     {
+      "path": "fixtures/x509-name-non-string.pem",
+      "mode": "100644",
+      "oid": "b98b3dea20f182de3b0af79e7edcf7a7dd350256"
+    },
+    {
       "path": "fuzzers/fuzz_ClientHelloParser.cc",
       "mode": "100644",
       "oid": "87d7ae5e303e1781383328486956644768e67ef5"
@@ -23744,7 +23794,7 @@
     {
       "path": "js-native-api/test_typedarray/binding.gyp",
       "mode": "100644",
-      "oid": "d708d2d2493bf6026942799692beb20f73c8235e"
+      "oid": "567354445e3de549a4d4f472ef5ac83c3f89fe21"
     },
     {
       "path": "js-native-api/test_typedarray/test.js",
@@ -23752,9 +23802,19 @@
       "oid": "3065ed30dd9984981a08ebe2dc0769745ffab88f"
     },
     {
+      "path": "js-native-api/test_typedarray/test_sharedarraybuffer.js",
+      "mode": "100644",
+      "oid": "e5bc1f90cf46fc378f9a104971bec181412b23e9"
+    },
+    {
       "path": "js-native-api/test_typedarray/test_typedarray.c",
       "mode": "100644",
       "oid": "240d024691e7722c32eb98e977015f13bf320cc9"
+    },
+    {
+      "path": "js-native-api/test_typedarray/test_typedarray_sharedarraybuffer.c",
+      "mode": "100644",
+      "oid": "f03ccfcdbca0f29caed7cca237f152250c40e425"
     },
     {
       "path": "js-native-api/testcfg.py",
@@ -24374,7 +24434,7 @@
     {
       "path": "node-api/test_buffer/binding.gyp",
       "mode": "100644",
-      "oid": "0a1dc92de7ffb4e3dd02b574c34c13b8e16f8417"
+      "oid": "4463d95a69b89b7aaf06da6cf4a82cee8d0e1157"
     },
     {
       "path": "node-api/test_buffer/test-external-buffer.js",
@@ -24384,12 +24444,12 @@
     {
       "path": "node-api/test_buffer/test.js",
       "mode": "100644",
-      "oid": "c51eddabc183e6f287b37edc22d01f4c5efed701"
+      "oid": "8ea0f5f01a7db97533c5f2213263c0a8a3cee8fb"
     },
     {
       "path": "node-api/test_buffer/test_buffer.c",
       "mode": "100644",
-      "oid": "9cfda6334fb3eff12e069f1323f6478a8d1157b3"
+      "oid": "cb5e609e91a4cf1aa36a0685d90a6089c31e9288"
     },
     {
       "path": "node-api/test_buffer/test_finalizer.c",
@@ -26924,7 +26984,7 @@
     {
       "path": "parallel/test-crypto-authenticated.js",
       "mode": "100644",
-      "oid": "e8fedf2d5d5072e00afd493ac2ac44748212b02e"
+      "oid": "239230b66dfda025fc6c789846d7783a485d06cd"
     },
     {
       "path": "parallel/test-crypto-certificate.js",
@@ -27322,9 +27382,19 @@
       "oid": "e8228b26bef832aaf5f843cd631f575029bc9c94"
     },
     {
+      "path": "parallel/test-crypto-public-pem-no-prompt.js",
+      "mode": "100644",
+      "oid": "56176981173a305244566c9b9c50fc95123f72cd"
+    },
+    {
       "path": "parallel/test-crypto-publicDecrypt-fails-first-time.js",
       "mode": "100644",
       "oid": "1d64e08920c63bb495073e164ce5f18ada3cd244"
+    },
+    {
+      "path": "parallel/test-crypto-random-cache-snapshot.js",
+      "mode": "100644",
+      "oid": "91ab713c30ea5ba7b1f1ba54156b30b6d0fba3da"
     },
     {
       "path": "parallel/test-crypto-random.js",
@@ -27412,9 +27482,14 @@
       "oid": "d9030d5cfc11e2daab7b2143373cff520bad62d0"
     },
     {
+      "path": "parallel/test-crypto-x509-name-non-string.js",
+      "mode": "100644",
+      "oid": "0551163b8e399590b347431e7c9428b5191356ce"
+    },
+    {
       "path": "parallel/test-crypto-x509.js",
       "mode": "100644",
-      "oid": "4e32222ceed17fca9ccd5540df27069ae1f238fb"
+      "oid": "a25d0377ff04fad5e330e42667a571d53df484f4"
     },
     {
       "path": "parallel/test-crypto.js",
@@ -27999,7 +28074,7 @@
     {
       "path": "parallel/test-dgram-udp6-link-local-address.js",
       "mode": "100644",
-      "oid": "5c090acc6b9e11019cee83e3b318231e97346d6e"
+      "oid": "2320d665cfddcc2b3b9de4ece0e1efad85e43b99"
     },
     {
       "path": "parallel/test-dgram-udp6-send-default-host.js",
@@ -28407,6 +28482,11 @@
       "oid": "d88ecefaa985caea34f8be3547b6548c5283a65b"
     },
     {
+      "path": "parallel/test-dns-resolve-null-bytes.js",
+      "mode": "100644",
+      "oid": "ef091d06a0d46c3977df79c746c5462a1bf5f385"
+    },
+    {
       "path": "parallel/test-dns-resolve-promises.js",
       "mode": "100644",
       "oid": "298d9f667891a5163efb4842032649826062fbc7"
@@ -28444,7 +28524,7 @@
     {
       "path": "parallel/test-dns-setlocaladdress.js",
       "mode": "100644",
-      "oid": "25bece328f4a7477b0bddb424f51dfab6fda196b"
+      "oid": "b47916115a26a4fb972ea941ac2ce5fe2ed5029f"
     },
     {
       "path": "parallel/test-dns-setserver-when-querying.js",
@@ -31197,6 +31277,16 @@
       "oid": "2cded0838ce1a43f1d7bc7c7b6006ebaafc09d7c"
     },
     {
+      "path": "parallel/test-http-agent-free-socket-pending-read.js",
+      "mode": "100644",
+      "oid": "a8ff4d681d65f1bcf27251bd87ee6356ac699954"
+    },
+    {
+      "path": "parallel/test-http-agent-free-socket-reuse-data-guard.js",
+      "mode": "100644",
+      "oid": "e1fec5318e011be6ee2868c2e93d8184ab8aa7af"
+    },
+    {
       "path": "parallel/test-http-agent-getname.js",
       "mode": "100644",
       "oid": "7153899ac58dbb53c961c218cd8dbe6d2524e723"
@@ -31240,6 +31330,11 @@
       "path": "parallel/test-http-agent-null.js",
       "mode": "100644",
       "oid": "0f87d098134b50ccd5efb5ad734ab43d06689e02"
+    },
+    {
+      "path": "parallel/test-http-agent-pending-read-before-flush.js",
+      "mode": "100644",
+      "oid": "ae1c8435471a1343d0d3b4ac9a459b0da65a9f69"
     },
     {
       "path": "parallel/test-http-agent-remove.js",
@@ -32452,6 +32547,11 @@
       "oid": "1a66ccfc6fc013595c6423b120c53a36400fadcd"
     },
     {
+      "path": "parallel/test-http-request-https-agent-checkserveridentity-reuse.js",
+      "mode": "100644",
+      "oid": "7247e7568e468f53ba9843e62d39b5ed2ebac052"
+    },
+    {
       "path": "parallel/test-http-request-invalid-method-error.js",
       "mode": "100644",
       "oid": "20897f08917683e0f8d71fe769faf783ca8cee07"
@@ -32627,6 +32727,16 @@
       "oid": "4215ee2f9df74e544ac6d84e78cf3f1e7d52a646"
     },
     {
+      "path": "parallel/test-http-server-destroy-pipelined-request.js",
+      "mode": "100644",
+      "oid": "278a181b3ab1ecea88d5d9963ac16827f02921cc"
+    },
+    {
+      "path": "parallel/test-http-server-destroy-socket-in-body.js",
+      "mode": "100644",
+      "oid": "a45c636785a92951e5300e31dca4af5067915f87"
+    },
+    {
       "path": "parallel/test-http-server-destroy-socket-on-client-error.js",
       "mode": "100644",
       "oid": "3cd38a4a7ec9d2b73b00245e2d9e3824adda2059"
@@ -32704,7 +32814,7 @@
     {
       "path": "parallel/test-http-server-multiple-client-error.js",
       "mode": "100644",
-      "oid": "9323132f4af4a5381fcc4ecadea1739f92d32df7"
+      "oid": "397dddf9020873c28f47db75e8dba7359683b0c0"
     },
     {
       "path": "parallel/test-http-server-non-utf8-header.js",
@@ -32725,6 +32835,11 @@
       "path": "parallel/test-http-server-options-server-response.js",
       "mode": "100644",
       "oid": "f5adf39bed6d16e00edcac6a8b14e11a97c5685d"
+    },
+    {
+      "path": "parallel/test-http-server-parser-reuse-after-destroy.js",
+      "mode": "100644",
+      "oid": "a0e5fd2659ad5002b6634f19f6411fafe8d6c1f5"
     },
     {
       "path": "parallel/test-http-server-reject-chunked-with-content-length.js",
@@ -33087,6 +33202,11 @@
       "oid": "40f147924407fe63dd24a0a18276a61e2c78ff9a"
     },
     {
+      "path": "parallel/test-http2-bidirectional-write-deadlock.js",
+      "mode": "100644",
+      "oid": "9dd4b91c5234ef55a1c0646fc1af970f3a044107"
+    },
+    {
       "path": "parallel/test-http2-binding.js",
       "mode": "100644",
       "oid": "7a91b2ba7406cd9e2dba6d76b8fbea44a6be0a78"
@@ -33187,6 +33307,11 @@
       "oid": "788253d29ae22f113296e389c9b3fd67b5e16d81"
     },
     {
+      "path": "parallel/test-http2-client-session-error-on-nghttp2-goaway-after-peer-goaway.js",
+      "mode": "100644",
+      "oid": "e7fda8fb401180c137f592543a45b727dae8efc4"
+    },
+    {
       "path": "parallel/test-http2-client-set-priority.js",
       "mode": "100644",
       "oid": "fbaa55ecd26f03a81a6054fb9d9e8f1f86b98d2f"
@@ -33245,6 +33370,11 @@
       "path": "parallel/test-http2-client-write-empty-string.js",
       "mode": "100644",
       "oid": "f0f0b8f012496485a5982216afcfdcd730452033"
+    },
+    {
+      "path": "parallel/test-http2-close-destroy-queued-body.js",
+      "mode": "100644",
+      "oid": "96262bc2d81832624e831598bc316c4217507b02"
     },
     {
       "path": "parallel/test-http2-close-while-writing.js",
@@ -33707,9 +33837,29 @@
       "oid": "671aa8335930177aa084b6b25040a5aefe6357e9"
     },
     {
+      "path": "parallel/test-http2-max-session-memory-consumption.js",
+      "mode": "100644",
+      "oid": "9de9b9c3eda616375789b251d2b9940a78dbef43"
+    },
+    {
       "path": "parallel/test-http2-max-session-memory-leak.js",
       "mode": "100644",
       "oid": "476c605783c81c018f73bf33a82b1136bf98163f"
+    },
+    {
+      "path": "parallel/test-http2-max-session-memory-pull-mode.js",
+      "mode": "100644",
+      "oid": "332506c003574bac617840d4d4e399e62d347bef"
+    },
+    {
+      "path": "parallel/test-http2-max-session-memory-read-restart.js",
+      "mode": "100644",
+      "oid": "1441405d5aa60147d7fbcd458376f11a102538a1"
+    },
+    {
+      "path": "parallel/test-http2-max-session-memory-stalled-data.js",
+      "mode": "100644",
+      "oid": "e6fcfea6029df0da131007fa91f020a731633fd3"
     },
     {
       "path": "parallel/test-http2-max-session-memory-stalled-headers.js",
@@ -33902,9 +34052,19 @@
       "oid": "a77fe2db5159622eafa04c03ea340b6bbf380189"
     },
     {
+      "path": "parallel/test-http2-read-n-larger-than-window.js",
+      "mode": "100644",
+      "oid": "a8fe82dde62f4832eb5dab3dcef9e515439d5401"
+    },
+    {
       "path": "parallel/test-http2-removed-header-stays-removed.js",
       "mode": "100644",
       "oid": "663249749a92b90153727dbf3bcb3b5ab17a1e98"
+    },
+    {
+      "path": "parallel/test-http2-removed-stream-headers-outlive-session.js",
+      "mode": "100644",
+      "oid": "2dbe66ddbf3abb006f76f70073492ede41c38325"
     },
     {
       "path": "parallel/test-http2-request-remove-connect-listener.js",
@@ -34037,6 +34197,16 @@
       "oid": "e7f8d03804fb789912f718ae1e117fa60efb1240"
     },
     {
+      "path": "parallel/test-http2-respond-with-fd-reset-inflight-read.js",
+      "mode": "100644",
+      "oid": "8d3367f4134229ebd6e8d279ffa8654d127f9943"
+    },
+    {
+      "path": "parallel/test-http2-respond-with-file-cancelled-crash.js",
+      "mode": "100644",
+      "oid": "c9687a7f92aae529b864520cc7d9a91ec6a6fd73"
+    },
+    {
       "path": "parallel/test-http2-respond-with-file-connection-abort.js",
       "mode": "100644",
       "oid": "d5ed3645708d95a216a485032c6e5f7866c0d8c2"
@@ -34077,14 +34247,74 @@
       "oid": "e4cd24ce20978225bad1ea0c2fd0a14282974682"
     },
     {
+      "path": "parallel/test-http2-server-close-destroy-queued-body.js",
+      "mode": "100644",
+      "oid": "6842b6251bd514b32fc7fa70815d1f78875677fe"
+    },
+    {
+      "path": "parallel/test-http2-server-destroy-js-stream.js",
+      "mode": "100644",
+      "oid": "08aaf3c8c12024b4c935f9c62994b860d754cfa4"
+    },
+    {
+      "path": "parallel/test-http2-server-destroy-pipelined-stream.js",
+      "mode": "100644",
+      "oid": "9d20e058bc355fa925f9b7d5a79d40ebb7af4c46"
+    },
+    {
+      "path": "parallel/test-http2-server-destroy-secure-connection.js",
+      "mode": "100644",
+      "oid": "5dcec960bcbd8615e33450024de0c4761da5b95a"
+    },
+    {
+      "path": "parallel/test-http2-server-destroy-socket-mid-read.js",
+      "mode": "100644",
+      "oid": "05c844016b834af7cf02bd7bc80e30cda72dc6b7"
+    },
+    {
+      "path": "parallel/test-http2-server-destroy-socket-trailers-goaway.js",
+      "mode": "100644",
+      "oid": "11ced0a69eed706d8d7f253d2dcc566cf0406325"
+    },
+    {
       "path": "parallel/test-http2-server-errors.js",
       "mode": "100644",
       "oid": "959ddccdc7c28a5c8b2cce6e8681b76eb0ef6709"
     },
     {
+      "path": "parallel/test-http2-server-goaway-notice-peer-end.js",
+      "mode": "100644",
+      "oid": "d94ba919a2667a6cc25d3735b12f2364f623a384"
+    },
+    {
+      "path": "parallel/test-http2-server-goaway-oversized-frame-peer-end.js",
+      "mode": "100644",
+      "oid": "e0dd1674d91b9a64db69dbe94d76aacecaaf2ad6"
+    },
+    {
+      "path": "parallel/test-http2-server-goaway-then-close-peer-goaway.js",
+      "mode": "100644",
+      "oid": "6433dd62800d4934a0bd093c80317eae2fab7b2a"
+    },
+    {
       "path": "parallel/test-http2-server-http1-client.js",
       "mode": "100644",
       "oid": "40e97f04a4e8882dca14bcead9123531e016460f"
+    },
+    {
+      "path": "parallel/test-http2-server-peer-goaway-unread-body-end.js",
+      "mode": "100644",
+      "oid": "ae5800836d2d29f639efaedd6fca761a0a243944"
+    },
+    {
+      "path": "parallel/test-http2-server-peer-goaway-unread-body-gc.js",
+      "mode": "100644",
+      "oid": "bddb6024a4865f6ef2b0c1977e93dd440424736f"
+    },
+    {
+      "path": "parallel/test-http2-server-peer-reset-pending-write-close.js",
+      "mode": "100644",
+      "oid": "0bc3574e27a11a0d23ac8c5364886fb88dba6f87"
     },
     {
       "path": "parallel/test-http2-server-push-disabled.js",
@@ -34197,6 +34427,16 @@
       "oid": "4a08f4552e62fd7f6ec1505cc5108fa0e0d1c28a"
     },
     {
+      "path": "parallel/test-http2-session-cleanup-on-nghttp2-goaway-after-peer-goaway.js",
+      "mode": "100644",
+      "oid": "b249ada325e7fc5184b5b3e0f74e125c72f87e5d"
+    },
+    {
+      "path": "parallel/test-http2-session-cleanup-on-nghttp2-goaway-unread-body.js",
+      "mode": "100644",
+      "oid": "70c11dbcf02419dd5a8a0876774224301bbb1283"
+    },
+    {
       "path": "parallel/test-http2-session-cleanup-on-nghttp2-goaway.js",
       "mode": "100644",
       "oid": "f3576f9f59bcbf61b75c1753709ea77778610d4e"
@@ -34275,6 +34515,11 @@
       "path": "parallel/test-http2-status-code.js",
       "mode": "100644",
       "oid": "d3642b4ff0217fc4ad51f02d9e221c620bbc55ad"
+    },
+    {
+      "path": "parallel/test-http2-stream-backpressure-unread-peer.js",
+      "mode": "100644",
+      "oid": "543aba02eba233e6b7cff5e6eac553466b4aae56"
     },
     {
       "path": "parallel/test-http2-stream-client.js",
@@ -34439,7 +34684,7 @@
     {
       "path": "parallel/test-https-agent-getname.js",
       "mode": "100644",
-      "oid": "8ead852b1df5dc755b9a996097995512e0de9e00"
+      "oid": "ae0d34a8866f907044b150f35cf39f91ae8da08b"
     },
     {
       "path": "parallel/test-https-agent-keylog.js",
@@ -34480,6 +34725,11 @@
       "path": "parallel/test-https-agent-sockets-leak.js",
       "mode": "100644",
       "oid": "15409d33dbd86a2da1459d9fbc1711ecb6eb24f5"
+    },
+    {
+      "path": "parallel/test-https-agent-tls-policy-reuse.js",
+      "mode": "100644",
+      "oid": "81cc8d4e149350fcc2817e93481db7a5f7c935f4"
     },
     {
       "path": "parallel/test-https-agent-unref-socket.js",
@@ -34555,6 +34805,11 @@
       "path": "parallel/test-https-drain.js",
       "mode": "100644",
       "oid": "1c8a29258f26f613e0a9446d1c165720d6e992dc"
+    },
+    {
+      "path": "parallel/test-https-empty-write-nested-parser-execute.js",
+      "mode": "100644",
+      "oid": "a505f155979df1e98a7e2c39a2ae0526096bedec"
     },
     {
       "path": "parallel/test-https-eof-for-eom.js",
@@ -34660,6 +34915,26 @@
       "path": "parallel/test-https-server-connections-checking-leak.js",
       "mode": "100644",
       "oid": "f79149ef70a9ab928e305efd8bbe66da7f2f364f"
+    },
+    {
+      "path": "parallel/test-https-server-destroy-pipelined-request.js",
+      "mode": "100644",
+      "oid": "6e3ac694e9369bf7571f30b6700e15af507ab7fd"
+    },
+    {
+      "path": "parallel/test-https-server-destroy-request-body.js",
+      "mode": "100644",
+      "oid": "da6b61be98a150c1d07812266c7693ce6aa05b46"
+    },
+    {
+      "path": "parallel/test-https-server-destroy-secure-connection-invalid.js",
+      "mode": "100644",
+      "oid": "e17363d950a9e07557c21f803876a71e4ac82ed2"
+    },
+    {
+      "path": "parallel/test-https-server-destroy-secure-connection.js",
+      "mode": "100644",
+      "oid": "7aa10c1faebe1606de558e88fdb21fa744e9d3bc"
     },
     {
       "path": "parallel/test-https-server-headers-timeout.js",
@@ -36177,6 +36452,11 @@
       "oid": "a52cee6794f8e4ceed3d2d8456ae212b753fc056"
     },
     {
+      "path": "parallel/test-net-socket-has-pending-read-pipe.js",
+      "mode": "100644",
+      "oid": "76055e433eb69e00cde81cdf8c1b9bb4bf550f5a"
+    },
+    {
       "path": "parallel/test-net-socket-local-address.js",
       "mode": "100644",
       "oid": "58645322f45100db599e91f9a6b289f0808b2661"
@@ -36379,7 +36659,7 @@
     {
       "path": "parallel/test-node-run.js",
       "mode": "100644",
-      "oid": "2629525684970246d04d559033b6ef83b72fe9c7"
+      "oid": "df0f394f3122c6a0d99bf6912b2908ada5e3b156"
     },
     {
       "path": "parallel/test-nodeeventtarget.js",
@@ -36729,7 +37009,7 @@
     {
       "path": "parallel/test-permission-fs-require.js",
       "mode": "100644",
-      "oid": "8406f9ec052eaea8c200d4e496241c9006e90831"
+      "oid": "23c1b7508b0d519f0b2f4464e81a15b9c7317b51"
     },
     {
       "path": "parallel/test-permission-fs-supported.js",
@@ -36757,9 +37037,14 @@
       "oid": "ed9e434b6b862b0b3736f9268d997aa57b01a8b4"
     },
     {
+      "path": "parallel/test-permission-fs-watch-recursive.js",
+      "mode": "100644",
+      "oid": "d3f1fd12983c48049b39ee9b6f2e802768d84500"
+    },
+    {
       "path": "parallel/test-permission-fs-wildcard.js",
       "mode": "100644",
-      "oid": "1b67f37c2dcda2317120735d3eebdae78d78ba5c"
+      "oid": "43e2465d46a1b142fba40f953ef4bae5c6b11215"
     },
     {
       "path": "parallel/test-permission-fs-windows-path.js",
@@ -38869,7 +39154,7 @@
     {
       "path": "parallel/test-sqlite-session.js",
       "mode": "100644",
-      "oid": "5d0cdd3d3c9a8d7fb972abd35ffaefcc31aa1aaf"
+      "oid": "6f559bebb9f9dd48d03e7589edb800e68114fad4"
     },
     {
       "path": "parallel/test-sqlite-statement-sync-columns.js",
@@ -40442,6 +40727,21 @@
       "oid": "23c92e7293458f2d1ff538780c3120c74fe60370"
     },
     {
+      "path": "parallel/test-tls-alpn-callback-sync-end-newsession.js",
+      "mode": "100644",
+      "oid": "6e20e4d112ab31adb88ed5961faf22066d9c5ef9"
+    },
+    {
+      "path": "parallel/test-tls-alpn-callback-sync-end.js",
+      "mode": "100644",
+      "oid": "96c6399839015b9cc427bb4d25a16429a93125f0"
+    },
+    {
+      "path": "parallel/test-tls-alpn-callback-sync-write.js",
+      "mode": "100644",
+      "oid": "d7e2d9098c4400bcdae00ffa7495c2cd4aaa7edb"
+    },
+    {
       "path": "parallel/test-tls-alpn-server-client.js",
       "mode": "100644",
       "oid": "a364d05e3dc210e3250206fb6fda65460793cc67"
@@ -40484,7 +40784,7 @@
     {
       "path": "parallel/test-tls-cert-ext-encoding.js",
       "mode": "100644",
-      "oid": "154e0cdcf02294589baee08b2405da10cb7f4da3"
+      "oid": "4c6e59a96389b921e0856cd68bc92116080e22fd"
     },
     {
       "path": "parallel/test-tls-cert-regression.js",
@@ -40494,7 +40794,7 @@
     {
       "path": "parallel/test-tls-check-server-identity.js",
       "mode": "100644",
-      "oid": "4863fca55165eecf9acb93dc6c4491a2fa8d2491"
+      "oid": "46e73174faf99ef2163c270da11a882794c04f56"
     },
     {
       "path": "parallel/test-tls-cipher-list.js",
@@ -40680,6 +40980,11 @@
       "path": "parallel/test-tls-connect-no-host.js",
       "mode": "100644",
       "oid": "97b95332c47c2e303077f29efd40bf15ba227575"
+    },
+    {
+      "path": "parallel/test-tls-connect-non-canonical-ip.js",
+      "mode": "100644",
+      "oid": "27a924ada519703cf15b55de1322a33e6fb51a69"
     },
     {
       "path": "parallel/test-tls-connect-pipe.js",
@@ -40987,6 +41292,11 @@
       "oid": "5fcfe495d516dba781f38258c1e0b2d80c37e686"
     },
     {
+      "path": "parallel/test-tls-keylog-sync-write.js",
+      "mode": "100644",
+      "oid": "5e806ae62e7a41a01ddab7d3bed7193f4d54295b"
+    },
+    {
       "path": "parallel/test-tls-keylog-tlsv13.js",
       "mode": "100644",
       "oid": "f26dece2f427f2f6b67adad4a812c07956351423"
@@ -41134,7 +41444,7 @@
     {
       "path": "parallel/test-tls-psk-alpn-callback-exception-handling.js",
       "mode": "100644",
-      "oid": "3d355c344f2f5fa92179d98d38c69fd4c8d3f487"
+      "oid": "d3cb9cee1b92dd7b0be2495724b65f2d8f8c3564"
     },
     {
       "path": "parallel/test-tls-psk-circuit.js",
@@ -41162,9 +41472,29 @@
       "oid": "ffd7c825b0f699a24f4ff47c0f0a66dbfbfb474c"
     },
     {
+      "path": "parallel/test-tls-renegotiate-authorized.js",
+      "mode": "100644",
+      "oid": "e9cd69adaa70f38a27e609d2b564d01ca6141dfe"
+    },
+    {
       "path": "parallel/test-tls-request-timeout.js",
       "mode": "100644",
       "oid": "6bbb8432f5ed0bbeeecea653d48246d5bdecf1d7"
+    },
+    {
+      "path": "parallel/test-tls-resume-no-session-id-context.js",
+      "mode": "100644",
+      "oid": "ec8c56696e7653720d613a8e537681015b103861"
+    },
+    {
+      "path": "parallel/test-tls-resume-psk-no-session-id-context.js",
+      "mode": "100644",
+      "oid": "dc413c1fc4e1ad4468ac5312dacf05fe73fa8c93"
+    },
+    {
+      "path": "parallel/test-tls-resume-servername.js",
+      "mode": "100644",
+      "oid": "63bda66f24f6ba9119632b116c1e0ccade19742a"
     },
     {
       "path": "parallel/test-tls-retain-handle-no-abort.js",
@@ -41242,6 +41572,11 @@
       "oid": "2517c7c8dbbb1f5365def1888039a9a1f6b4f993"
     },
     {
+      "path": "parallel/test-tls-session-cache-sni.js",
+      "mode": "100644",
+      "oid": "f9bded9eaec6d76dd10fc82e96e61de1bc99a829"
+    },
+    {
       "path": "parallel/test-tls-session-cache.js",
       "mode": "100644",
       "oid": "9524764aa609eeeef711ae0cf827674361756568"
@@ -41255,6 +41590,11 @@
       "path": "parallel/test-tls-session-timeout-errors.js",
       "mode": "100644",
       "oid": "6e5646127c80b4a8754c0bd7e49bb350e655c437"
+    },
+    {
+      "path": "parallel/test-tls-session-unauthorized-resume.js",
+      "mode": "100644",
+      "oid": "89408e3e02755a606d10d8231feda4942afeb9b9"
     },
     {
       "path": "parallel/test-tls-set-ciphers-error.js",
@@ -41347,6 +41687,26 @@
       "oid": "9a28a8c660fff4b258b127d11d978191f19fdfac"
     },
     {
+      "path": "parallel/test-tls-sni-context-ca-only.js",
+      "mode": "100644",
+      "oid": "07ac936422c5ebf2a009a0021c26b306a0c25295"
+    },
+    {
+      "path": "parallel/test-tls-sni-context-crl-only-openssl-ca.js",
+      "mode": "100644",
+      "oid": "ffd344c2d525b81a1c2c53cd1860cfd0e7824064"
+    },
+    {
+      "path": "parallel/test-tls-sni-context-crl-only.js",
+      "mode": "100644",
+      "oid": "ceabc2fe4b48f95cb5c3108580dff10819b67cce"
+    },
+    {
+      "path": "parallel/test-tls-sni-context-renegotiate.js",
+      "mode": "100644",
+      "oid": "756a9ad1e6edd322fe1df10e65eaa95e6470b31d"
+    },
+    {
       "path": "parallel/test-tls-sni-option.js",
       "mode": "100644",
       "oid": "9ac5a8c5622de47d60c91531798706bb65e17d37"
@@ -41400,6 +41760,11 @@
       "path": "parallel/test-tls-socket-snicallback-without-server.js",
       "mode": "100644",
       "oid": "9ad5d554c81c397f92a7aa02f03648ed9a63a252"
+    },
+    {
+      "path": "parallel/test-tls-spki-blocklist.js",
+      "mode": "100644",
+      "oid": "a7d83e096a77534265b748e004026118fc07a9c1"
     },
     {
       "path": "parallel/test-tls-startcom-wosign-whitelist.js",
@@ -43064,7 +43429,7 @@
     {
       "path": "parallel/test-whatwg-url-custom-setters.js",
       "mode": "100644",
-      "oid": "b98bf5d8d3b3939d54a489e884f9b01b62acb10d"
+      "oid": "061ccf6f4480f0eedc0eb0d04c2f55053cbe9cbb"
     },
     {
       "path": "parallel/test-whatwg-url-custom-tostringtag.js",
@@ -44059,7 +44424,7 @@
     {
       "path": "parallel/test-zlib-invalid-input.js",
       "mode": "100644",
-      "oid": "721badc13f6afe3d83501453a8cedf1477b02b32"
+      "oid": "95177bb150e9cb1a6fae218b6a14d08488d26dc1"
     },
     {
       "path": "parallel/test-zlib-kmaxlength-rangeerror.js",
@@ -44089,7 +44454,7 @@
     {
       "path": "parallel/test-zlib-params.js",
       "mode": "100644",
-      "oid": "18271fe022a96d2911d99aaa5776d377b7ffe757"
+      "oid": "9c110287b26bf0d16f55170a0821cb59163f1856"
     },
     {
       "path": "parallel/test-zlib-premature-end.js",
@@ -44734,7 +45099,7 @@
     {
       "path": "pummel/test-heapsnapshot-near-heap-limit-by-api.js",
       "mode": "100644",
-      "oid": "9a412efb5b3158685424c65313efd98d42182422"
+      "oid": "ee410c9dd8f600e493b0df503d4cdb7200007e7d"
     },
     {
       "path": "pummel/test-heapsnapshot-near-heap-limit.js",
@@ -44999,7 +45364,7 @@
     {
       "path": "sea/sea.status",
       "mode": "100644",
-      "oid": "96d7827741fcc7c2f21557145e4ee6773751a658"
+      "oid": "3303498018199f893355cfcb5691044c4b9b6741"
     },
     {
       "path": "sea/test-single-executable-application-asset-keys-empty.js",
@@ -45415,6 +45780,11 @@
       "path": "sequential/test-http2-ping-flood.js",
       "mode": "100644",
       "oid": "b414aca8a4703a0af92c02a4b4a5a12cf507f9d7"
+    },
+    {
+      "path": "sequential/test-http2-retain-write-buffers-on-reset.js",
+      "mode": "100644",
+      "oid": "f918a4451830d7750ea44fc24aeb316aa2a18c5f"
     },
     {
       "path": "sequential/test-http2-settings-flood.js",

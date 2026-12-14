@@ -118,4 +118,4 @@ This generated reference summarizes package and framework canaries by support bo
 - HTTP SDKs and Convex-compatible `"use node"` actions are supported only where Application canaries pass on Node22 and Node24.
 - Tooling packages are local-development or build-time evidence unless their row explicitly says Application support.
 - Native addons, package-owned binaries, child-process tools, and raw server listeners require service/microVM routing in production.
-- The generated evidence pages show lane-local results for Node26 Current/non-LTS separately from supported-LTS claims.
+- The generated evidence pages show lane-local results for Node 26 separately from supported-LTS claims.

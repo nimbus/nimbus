@@ -130,6 +130,13 @@ pub struct RuntimeNodeLtsLane {
     pub evidence_policy: String,
 }
 
+impl RuntimeNodeLtsLane {
+    fn has_nimbus_lts_support(&self) -> bool {
+        self.support_phase.is_supported_lts()
+            && self.evidence_policy == "supported_lts_lane_local_evidence"
+    }
+}
+
 static NODE_LTS_REGISTRY: OnceLock<RuntimeNodeLtsRegistry> = OnceLock::new();
 
 fn node_lts_registry() -> &'static RuntimeNodeLtsRegistry {
@@ -265,7 +272,7 @@ impl RuntimeCompatibilityTarget {
         node_lts_registry()
             .lanes
             .iter()
-            .filter(|lane| lane.support_phase.is_supported_lts())
+            .filter(|lane| lane.has_nimbus_lts_support())
             .filter_map(|lane| lane.runtime_compatibility_target)
             .collect()
     }
@@ -278,8 +285,8 @@ impl RuntimeCompatibilityTarget {
     }
 
     pub fn is_supported_node_lts(self) -> bool {
-        self.node_support_phase()
-            .is_some_and(RuntimeNodeSupportPhase::is_supported_lts)
+        self.node_lts_metadata()
+            .is_some_and(RuntimeNodeLtsLane::has_nimbus_lts_support)
     }
 
     /// Returns the largest `ArrayBuffer` allocation that this target accepts,

@@ -105,7 +105,7 @@
     },
     {
       "lane": "node24",
-    "node_release_phase": "active_lts",
+    "node_release_phase": "maintenance_lts",
     "faas_role": "supported_lts_default",
     "product_default_after_nfrc": true,
     "enterprise_lts_support": true,
@@ -117,13 +117,13 @@
         "canary-registry"
       ],
       "doc_generation": {
-        "public_label": "Default supported Active LTS",
+        "public_label": "Default supported Maintenance LTS",
         "show_in_version_table": true
       }
     },
         {
             "lane": "node26",
-            "node_release_phase": "current_non_lts",
+            "node_release_phase": "active_lts",
             "faas_role": "current_line",
             "product_default_after_nfrc": false,
             "enterprise_lts_support": false,
@@ -135,7 +135,7 @@
                 "canary-registry"
             ],
             "doc_generation": {
-                "public_label": "Current-line, non-LTS compatibility",
+                "public_label": "Current-line compatibility",
                 "show_in_version_table": true
             }
     }
@@ -565,8 +565,8 @@
       ]
     },
     {
-      "id": "node26-is-current-non-lts",
-      "claim": "Node26 is Current/non-LTS in Nimbus support docs until Node itself enters LTS and supported-LTS gates pass.",
+      "id": "node26-pending-support",
+      "claim": "Node 26 is upstream Active LTS. Nimbus requires lane-specific evidence before it declares LTS support.",
       "status": "supported_in_process",
       "evidence_refs": [
         "node-lts-lane-registry",

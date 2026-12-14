@@ -12,13 +12,13 @@ This generated reference lists the Node API families Nimbus exposes, denies, or 
 | --- | --- | --- | --- | --- | --- | --- |
 | Node20 | Supported Local Dev Only | EOL legacy | no | no | `v20.20.2` | legacy-grace regression only |
 | Node22 | Supported In Process | Maintenance LTS | no | yes | `v22.23.2` | lane-local LTS evidence |
-| Node24 | Supported In Process | Active LTS | yes | yes | `v24.21.0` | lane-local LTS evidence |
-| Node26 | Supported In Process | Current non-LTS | no | no | `v26.10.0` | Current non-LTS; promote to LTS support only after LTS and lane-local evidence |
+| Node24 | Supported In Process | Maintenance LTS | yes | yes | `v24.21.0` | lane-local LTS evidence |
+| Node26 | Supported In Process | Active LTS | no | no | `v26.10.0` | Current line pending lane-specific evidence for LTS support |
 
 Product default is a routing default, not an evidence priority.
 Node22 and Node24 are supported LTS targets with lane-local evidence.
 Node20 remains selectable as legacy-grace regression coverage, but it is not active enterprise LTS support.
-Node26 is Current/non-LTS compatibility evidence and is not enterprise LTS support until Node itself enters LTS and supported-LTS gates pass.
+Node 26 has entered Active LTS upstream. Nimbus still requires lane-specific evidence for enterprise LTS support.
 
 ## Support Vocabulary
 
@@ -45,7 +45,7 @@ The default-support posture separates the full official fixture corpus from the 
 | Node26 | Current | 5578 | 2092 | 2092 / 2092 | 0 | 512 | 2069 | 814 | 91 |
 
 Node24 remains the product-default routing target, but the well-supported default label is gated on NDS closeout. Until Node22 and Node24 are green for the V8-isolate-required surface, these generated counts are the public contract.
-Node26 is Current/non-LTS observation evidence and is shown separately from supported LTS claims.
+Nimbus reports Node 26 results separately until the LTS support checks pass.
 
 ## Capability Classes
 

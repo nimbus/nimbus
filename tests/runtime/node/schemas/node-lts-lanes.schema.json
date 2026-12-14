@@ -157,7 +157,7 @@
             "enum": [
               "legacy_grace_regression_only",
               "supported_lts_lane_local_evidence",
-              "current_non_lts_lane_local_evidence_until_lts_promotion"
+              "current_line_lane_local_evidence_until_lts_promotion"
             ]
           }
         }

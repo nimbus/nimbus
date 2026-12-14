@@ -8,18 +8,18 @@
   "runtime_limits_preset": "application_node24",
   "upstream": {
     "repo": "nodejs/node",
-    "tag": "v24.21.0",
-    "commit": "955266bfdd854cd280dffd47548673914484e4c0",
-    "tag_object": "f37d7da830134b5314a14ced553273786a2bb4cd",
+    "tag": "v24.24.0",
+    "commit": "5ce7963b998f5e944b6f18def1dbe23e7e2e164d",
+    "tag_object": "e7b6cdd8fb6247ca395ced01144e34bc4072bb65",
     "fixture_subtree": "test",
     "source_kind": "vendored_official_fixture_corpus"
   },
   "fixture_provenance": {
-    "synced_at": "2026-09-22T18:23:15Z",
-    "selection_command": "python3 scripts/runtime/node/sync.py --lane node24 --upstream-tag v24.21.0 --apply",
-    "nimbus_sync_commit": "cd3cef4fd0acceb5e34d933815f1bc43e8eeaec9",
-    "recorded_at": "2026-09-22",
-    "recorded_from": "local nodejs/node checkout via git rev-parse v24.21.0 and git rev-parse v24.21.0^{commit} after git fetch --tags"
+    "synced_at": "2026-12-14T01:13:46Z",
+    "selection_command": "python3 scripts/runtime/node/sync.py --lane node24 --upstream-tag v24.24.0 --apply",
+    "nimbus_sync_commit": "b8e80b67ce120c797635100be6e864531a65579a",
+    "recorded_at": "2026-12-14",
+    "recorded_from": "git rev-parse v24.24.0^{} v24.24.0 in the local nodejs/node checkout verified the commit and annotated tag."
   },
   "vendored_fixture_root": "crates/nimbus-runtime/src/runtime/tests/node_compat_fixtures/node24/test",
   "manifest_docs": [

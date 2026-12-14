@@ -168,6 +168,9 @@ fn container_execute_mode_enforces_proxy_policy_and_live_reload() {
 fn smoke_config(workdir: &Path, first_port: u16) -> ContainerSandboxBackendConfig {
     let mut config = ContainerSandboxBackendConfig::under_root(workdir);
     config.start_mode = ContainerStartMode::Execute;
+    // AWS runners use 10.0.x.x. Keep the test bridge and its proxy gateway
+    // outside the runner network so guest requests reach the local proxy.
+    config.node_network_supernet = "10.251.0.0/16".to_owned();
     config.conmon_path = default_existing_path("/usr/bin/conmon", "conmon");
     config.runtime_path = default_existing_path("/usr/bin/crun", "crun");
     config.buildah_path = default_existing_path("/usr/bin/buildah", "buildah");

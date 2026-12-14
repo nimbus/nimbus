@@ -37,16 +37,15 @@ Allowed values:
 | --- | --- |
 | `"20"` | Run eligible Node action modules with the Node20 legacy-grace compatibility target |
 | `"22"` | Run eligible Node action modules with the Node22 Maintenance LTS compatibility target |
-| `"24"` | Run eligible Node action modules with the Node24 Active LTS compatibility target; current product default |
-| `"26"` | Run eligible Node action modules with the Node26 Current/non-LTS compatibility target |
+| `"24"` | Run eligible Node action modules with the default Node24 Maintenance LTS target |
+| `"26"` | Run eligible Node action modules with the Node26 compatibility target pending LTS support |
 
 If no value is configured, Nimbus uses the product default from the lane
 registry, currently Node24. Product default is a routing default, not an
 evidence priority.
 
-Node26 is a Current/non-LTS compatibility target, not a preview label and not
-enterprise LTS support until Node itself enters LTS and supported-LTS gates
-pass. The generated [compatibility](compatibility.md) page is the source of
+Node26 is in Active LTS upstream. Nimbus requires the support checks to
+pass before it grants enterprise LTS support. The generated [compatibility](compatibility.md) page is the source of
 truth for per-version support status.
 
 ## Debug Node API Usage

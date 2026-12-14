@@ -1,11 +1,11 @@
 # NFRC11 Release-Train Automation
 
 Initial date: 2026-05-28
-Last refreshed: 2026-09-22
+Last refreshed: 2026-12-13
 Authoring agent: Codex
 Initial repository baseline: `e7e8b9d6`
-Refresh repository baseline: `cd3cef4fd`
-Relevant Node lanes: Node20 `v20.20.2`, Node22 `v22.23.2`, Node24 `v24.21.0`, Node26 `v26.10.0`
+Refresh repository baseline: `b8e80b67c`
+Relevant Node lanes: Node20 `v20.20.2`, Node22 `v22.24.0`, Node24 `v24.24.0`, Node26 `v26.15.0`
 
 ## Git Status Summary
 
@@ -21,8 +21,8 @@ lifecycle changes before public docs move.
 Future changes to release metadata must update this proof because the verifier
 requires these digest markers:
 
-- tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: 74d6e560865153183b2b46ffed8396ed4722e75531c12b6bdfd2e190194610dd
-- tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 243a9686bfc38a26e673286f9f7cad4165171de87645148a24470165783675ee
+- tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: 31f2db93abf9732a45fa810ecf0938611277eee36946488c3e0e9a8f3bfca5df
+- tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 98222a7749ffbf6d30e60b95d0d0d60cba074a1a8f9b1b99084db9c83cd6be6f
 
 ## Files Changed
 
@@ -235,3 +235,10 @@ Results from the 2026-09-22 refresh:
 
 - NFRC12 still owns wiring this verifier into PR and scheduled CI lanes.
 - NFRC13 still owns the final all-row verifier and closeout pass.
+
+## 2026-12-13 release refresh
+
+Updated the Node 22, 24 and 26 test subtrees from their official tags.
+The live release probe matched all four feeds. The upstream comparison verified
+all four identity manifests. This refresh does not change the results from prior
+compatibility runs.

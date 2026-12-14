@@ -30,9 +30,8 @@ obvious.
 
 Node24 is the product default. Product default is a routing default, not an
 evidence priority. Node22 and Node24 are supported LTS targets with lane-local
-evidence. Node26 is Current/non-LTS compatibility evidence and is not
-enterprise LTS support until Node itself enters LTS and supported-LTS gates
-pass. Node20 remains selectable only as legacy-grace regression coverage after
+evidence. Node26 is in Active LTS upstream. Nimbus requires the support checks
+to pass before it grants enterprise LTS support. Node20 remains selectable only as legacy-grace regression coverage after
 its 2026-04-30 EOL.
 
 Configure the target in `convex.json`:

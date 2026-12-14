@@ -38,8 +38,8 @@ REQUIRED_CONSUMER_CRATES = {"nimbus-runtime", "nimbus-tenant", "nimbus-convex"}
 EXPECTED_PHASES = {
     "node20": "eol_legacy",
     "node22": "maintenance_lts",
-    "node24": "active_lts",
-    "node26": "current_non_lts",
+    "node24": "maintenance_lts",
+    "node26": "active_lts",
 }
 EXPECTED_MODULE_VERSIONS = {
     "node20": "115",
@@ -47,6 +47,7 @@ EXPECTED_MODULE_VERSIONS = {
     "node24": "137",
     "node26": "147",
 }
+CURRENT_LINE_POLICY = "current_line_lane_local_evidence_until_lts_promotion"
 SUPPORTED_LTS_POLICY = "supported_lts_lane_local_evidence"
 
 
@@ -139,9 +140,9 @@ def validate_registry() -> list[str]:
         runtime_target = lane.get("runtime_compatibility_target")
         if lane_name == "node26":
             if runtime_target != "Node26":
-                errors.append("node26 Current/non-LTS lane must claim the Node26 compatibility target")
-            if lane.get("evidence_policy") != "current_non_lts_lane_local_evidence_until_lts_promotion":
-                errors.append("node26 Current/non-LTS lane must use current-line evidence policy")
+                errors.append("node26 compatibility lane must claim the Node26 compatibility target")
+            if lane.get("evidence_policy") != CURRENT_LINE_POLICY:
+                errors.append("node26 compatibility lane must use current-line evidence policy")
 
         if not isinstance(fixture_path, str):
             errors.append(f"{lane_name} fixture_corpus_path must be set")
@@ -170,7 +171,7 @@ def validate_registry() -> list[str]:
                 f"{lane_name} runtime_compatibility_target does not match fixture manifest: {runtime_target} != {manifest_target}"
             )
 
-        if expected_phase in {"maintenance_lts", "active_lts"}:
+        if lane_name in {"node22", "node24"}:
             if lane.get("evidence_policy") != SUPPORTED_LTS_POLICY:
                 errors.append(f"{lane_name} supported LTS lane must use lane-local evidence")
         if expected_phase == "eol_legacy":

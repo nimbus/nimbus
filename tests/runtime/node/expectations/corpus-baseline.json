@@ -442,11 +442,6 @@
         "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: resource mismatch in before"
       },
       {
-        "test_relative_path": "test/async-hooks/test-async-local-storage-async-functions.js",
-        "fixture_source_relative_path": "node22/test/async-hooks/test-async-local-storage-async-functions.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:"
-      },
-      {
         "test_relative_path": "test/async-hooks/test-async-local-storage-errors.js",
         "fixture_source_relative_path": "node22/test/async-hooks/test-async-local-storage-errors.js",
         "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:"
@@ -2389,11 +2384,6 @@
         "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: resource mismatch in before"
       },
       {
-        "test_relative_path": "test/async-hooks/test-async-local-storage-async-functions.js",
-        "fixture_source_relative_path": "node24/test/async-hooks/test-async-local-storage-async-functions.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:"
-      },
-      {
         "test_relative_path": "test/async-hooks/test-async-local-storage-errors.js",
         "fixture_source_relative_path": "node24/test/async-hooks/test-async-local-storage-errors.js",
         "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:"
@@ -4054,11 +4044,6 @@
         "reason": "runtime JavaScript error: Error: ENOENT: no such file or directory, open '/tmp/nvx-mMBNrw/app/.nimbus/convex/test/fixtures/keys/ml_kem_512_private_seed_only.pem'"
       },
       {
-        "test_relative_path": "test/parallel/test-webcrypto-keygen.js",
-        "fixture_source_relative_path": "node24/test/parallel/test-webcrypto-keygen.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:"
-      },
-      {
         "test_relative_path": "test/parallel/test-webcrypto-promise-prototype-pollution.mjs",
         "fixture_source_relative_path": "node24/test/parallel/test-webcrypto-promise-prototype-pollution.mjs",
         "reason": "runtime JavaScript error: TypeError: Failed to execute 'call' on 'SubtleCrypto': Argument 1 can not be converted to a CryptoKey"
@@ -4224,11 +4209,6 @@
         "test_relative_path": "test/async-hooks/test-async-exec-resource-match.js",
         "fixture_source_relative_path": "node26/test/async-hooks/test-async-exec-resource-match.js",
         "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: resource mismatch in before"
-      },
-      {
-        "test_relative_path": "test/async-hooks/test-async-local-storage-async-functions.js",
-        "fixture_source_relative_path": "node26/test/async-hooks/test-async-local-storage-async-functions.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:"
       },
       {
         "test_relative_path": "test/async-hooks/test-async-local-storage-errors.js",
@@ -4499,11 +4479,6 @@
         "test_relative_path": "test/es-module/test-esm-undefined-cjs-global-like-variables.js",
         "fixture_source_relative_path": "node26/test/es-module/test-esm-undefined-cjs-global-like-variables.js",
         "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: The input did not match the regular expression /require is not defined in ES module scope, you can use import instead$/. Input:"
-      },
-      {
-        "test_relative_path": "test/es-module/test-esm-virtual-json.mjs",
-        "fixture_source_relative_path": "node26/test/es-module/test-esm-virtual-json.mjs",
-        "reason": "runtime JavaScript error: TypeError: register is not a function"
       },
       {
         "test_relative_path": "test/es-module/test-extensionless-esm-type-commonjs.js",
@@ -5832,8 +5807,8 @@
       },
       {
         "test_relative_path": "test/parallel/test-sqlite-statement-sync.js",
-        "fixture_source_relative_path": "node26/test/parallel/test-sqlite-statement-sync.js",
-        "reason": "runtime JavaScript error: TypeError: stmt.close is not a function"
+        "fixture_source_relative_path": "node26/test/parallel/test-sqlite-statement.js",
+        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:"
       },
       {
         "test_relative_path": "test/parallel/test-sqlite-template-tag.js",
@@ -5952,13 +5927,13 @@
       },
       {
         "test_relative_path": "test/parallel/test-trace-events-api.js",
-        "fixture_source_relative_path": "node26/test/parallel/test-trace-events-api.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+        "fixture_source_relative_path": "node26/test/trace_events/test-trace-events-api.js",
+        "reason": "runtime JavaScript error: Uncaught (in promise) Error: runtime JavaScript error: Error: Cannot find module 'internal/trace_events'"
       },
       {
         "test_relative_path": "test/parallel/test-trace-events-bootstrap.js",
-        "fixture_source_relative_path": "node26/test/parallel/test-trace-events-bootstrap.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+        "fixture_source_relative_path": "node26/test/trace_events/test-trace-events-bootstrap.js",
+        "reason": "runtime JavaScript error: Error: Cannot find module '../common/trace_events'"
       },
       {
         "test_relative_path": "test/parallel/test-trace-events-console.js",
@@ -5972,8 +5947,8 @@
       },
       {
         "test_relative_path": "test/parallel/test-trace-events-environment.js",
-        "fixture_source_relative_path": "node26/test/parallel/test-trace-events-environment.js",
-        "reason": "runtime JavaScript error: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+        "fixture_source_relative_path": "node26/test/trace_events/test-trace-events-environment.js",
+        "reason": "runtime JavaScript error: Error: Cannot find module '../common/trace_events'"
       },
       {
         "test_relative_path": "test/parallel/test-trace-events-get-category-enabled-buffer.js",

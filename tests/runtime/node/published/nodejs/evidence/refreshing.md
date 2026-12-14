@@ -14,8 +14,8 @@ Nimbus currently carries these selectable Node.js compatibility lanes:
 | --- | --- | --- |
 | `node20` | Legacy grace | EOL regression lane, not active enterprise LTS support. |
 | `node22` | Supported | Maintenance LTS lane. |
-| `node24` | Default | Current default Node.js runtime target and Active LTS lane. |
-| `node26` | Current/non-LTS | Current-line compatibility lane; not enterprise LTS until LTS promotion gates pass. |
+| `node24` | Default | Default Node.js runtime target in Maintenance LTS. |
+| `node26` | Compatibility | Active LTS upstream. Nimbus support checks are pending. |
 
 Future lanes should use the same `nodeNN` shape and start with checked-in lane
 metadata under `crates/nimbus-runtime/src/runtime/tests/node_compat_manifests/lanes/`.

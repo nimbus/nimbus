@@ -82,7 +82,7 @@
               "product_default",
               "supported_lts",
               "legacy_grace",
-              "current_non_lts",
+              "current_line",
               "unknown"
             ],
             "type": "string"

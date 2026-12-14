@@ -15,6 +15,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from lane_registry import CURRENT_LINE_POLICY, EXPECTED_PHASES  # noqa: E402
 from latest_suite_tags import validate_latest_payload  # noqa: E402
 from schema import default_schema_path, load_json, validate_payload_against_schema  # noqa: E402
 
@@ -83,12 +84,6 @@ PROOF_README_PATH = PROOF_PATH.parent / "README.md"
 DIST_INDEX_URL = "https://nodejs.org/dist/index.json"
 SCHEDULE_URL = "https://raw.githubusercontent.com/nodejs/Release/main/schedule.json"
 
-EXPECTED_PHASES = {
-    "node20": "eol_legacy",
-    "node22": "maintenance_lts",
-    "node24": "active_lts",
-    "node26": "current_non_lts",
-}
 EXPECTED_PRODUCT_DEFAULT = "node24"
 
 
@@ -172,6 +167,8 @@ def status_lanes_by_name(payload: dict[str, Any]) -> dict[str, dict[str, Any]]:
 def expected_dashboard_role(lane: dict[str, Any]) -> str:
     if lane.get("product_default") is True:
         return "default"
+    if lane.get("evidence_policy") == CURRENT_LINE_POLICY:
+        return "current"
     phase = lane.get("support_phase")
     if phase in {"maintenance_lts", "active_lts"}:
         return "supported"
@@ -185,13 +182,15 @@ def expected_dashboard_role(lane: dict[str, Any]) -> str:
 def release_train_role(lane: dict[str, Any]) -> str:
     if lane.get("product_default") is True:
         return "product_default"
+    if lane.get("evidence_policy") == CURRENT_LINE_POLICY:
+        return "current_line"
     phase = lane.get("support_phase")
     if phase in {"maintenance_lts", "active_lts"}:
         return "supported_lts"
     if phase == "eol_legacy":
         return "legacy_grace"
     if phase == "current_non_lts":
-        return "current_non_lts"
+        return "current_line"
     return "unknown"
 
 
@@ -586,7 +585,7 @@ def render_markdown(summary: dict[str, Any]) -> list[str]:
             "",
             "Node24 remains the product default, Node22 remains supported",
             "Maintenance LTS, Node20 remains legacy-grace regression coverage,",
-            "and Node26 remains Current/non-LTS until LTS promotion gates pass.",
+            "and Node26 awaits Nimbus LTS support checks after entering Active LTS upstream.",
             "",
             "## Source Digests",
             "",
@@ -709,6 +708,11 @@ def command_self_test(_: argparse.Namespace) -> int:
     status_summary = load_json(STATUS_SUMMARY_PATH)
     dashboard_summary = load_json(DASHBOARD_SUMMARY_PATH)
     errors: list[str] = []
+
+    # An upstream LTS transition alone cannot grant Nimbus support.
+    candidate = dict(lanes_by_name(registry)["node26"], support_phase="active_lts")
+    if expected_dashboard_role(candidate) != "current" or release_train_role(candidate) != "current_line":
+        errors.append("upstream LTS must not promote the Node26 evidence lane")
 
     def expect_drift(name: str, mutator, expected_kind: str) -> None:
         test_registry = copy.deepcopy(registry)

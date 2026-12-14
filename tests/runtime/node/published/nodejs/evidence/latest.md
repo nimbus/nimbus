@@ -16,8 +16,8 @@ It is a support summary, not a blanket Node.js compatibility claim.
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Node20 | Legacy grace; EOL | `v20.20.2` | 4248 | 938 | 3297 | 13 | 0 | 22.1% | 100.0% |
 | Node22 | Supported; Maintenance LTS | `v22.23.2` | 4762 | 2364 | 2378 | 20 | 0 | 49.6% | 100.0% |
-| Node24 | Product default; Active LTS | `v24.21.0` | 5729 | 2399 | 3281 | 49 | 0 | 41.9% | 100.0% |
-| Node26 | Current | `v26.10.0` | 6201 | 2093 | 4041 | 67 | 0 | 33.8% | 100.0% |
+| Node24 | Product default; Maintenance LTS | `v24.21.0` | 5729 | 2399 | 3281 | 49 | 0 | 41.9% | 100.0% |
+| Node26 | Current line pending Nimbus LTS support | `v26.10.0` | 6201 | 2093 | 4041 | 67 | 0 | 33.8% | 100.0% |
 
 ## Package/Framework Canaries
 
