@@ -25,7 +25,7 @@ metadata changes.
 
 Node24 remains the product default, Node22 remains supported
 Maintenance LTS, Node20 remains legacy-grace regression coverage,
-and Node26 remains Current/non-LTS until LTS promotion gates pass.
+and Node26 awaits Nimbus LTS support checks after entering Active LTS upstream.
 
 ## Source Digests
 

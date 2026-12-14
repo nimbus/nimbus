@@ -140,9 +140,9 @@ def validate_registry() -> list[str]:
         runtime_target = lane.get("runtime_compatibility_target")
         if lane_name == "node26":
             if runtime_target != "Node26":
-                errors.append("node26 Current/non-LTS lane must claim the Node26 compatibility target")
+                errors.append("node26 compatibility lane must claim the Node26 compatibility target")
             if lane.get("evidence_policy") != CURRENT_LINE_POLICY:
-                errors.append("node26 Current/non-LTS lane must use current-line evidence policy")
+                errors.append("node26 compatibility lane must use current-line evidence policy")
 
         if not isinstance(fixture_path, str):
             errors.append(f"{lane_name} fixture_corpus_path must be set")
