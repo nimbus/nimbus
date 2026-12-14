@@ -13,16 +13,15 @@ if (!common.hasCrypto) common.skip('missing crypto');
 
 const require = createRequire(import.meta.url);
 const { kSupportedAlgorithms } = require('internal/crypto/util');
-const { getFips } = require('node:crypto');
-const { hasOpenSSL } = require('../common/crypto');
+const { getFips, getHashes } = require('node:crypto');
 const { subtle } = globalThis.crypto;
 
 const TypedArrayPrototype = Object.getPrototypeOf(Uint8Array.prototype);
 const data = new TextEncoder().encode('prototype pollution');
 const modulusLength = getFips() === 1 ? 2048 : 1024;
 
-// Avoids SubtleCrypto.supports(), which warns and invokes the registry's
-// experimental-algorithm getters.
+// Avoids SubtleCrypto.supports(), which can invoke the registry's
+// experimental-algorithm warning getters.
 function supports(operation, name) {
   return Object.hasOwn(kSupportedAlgorithms[operation] ?? {}, name);
 }
@@ -134,24 +133,32 @@ if (supports('digest', 'cSHAKE128')) {
         message: /Unsupported CShakeParams functionName/,
       })));
 
-  // asyncDigest() picks the cSHAKE job over plain SHAKE on a non-empty
+  // asyncDigest() picks cSHAKE over plain SHAKE on a non-empty
   // customization.
-  if (hasOpenSSL(3)) {
+  {
     const algorithm = {
       name: 'cSHAKE128',
       outputLength: 256,
       customization: new Uint8Array([1, 2, 3]),
     };
-    const expected = new Uint8Array(await subtle.digest(algorithm, data));
-    const plain = new Uint8Array(
-      await subtle.digest({ name: 'cSHAKE128', outputLength: 256 }, data));
-    assert.notDeepStrictEqual(expected, plain);
-    await withPoisoned(poisonTypedArrayByteLength(0),
-                       common.mustCall(async () => {
-                         assert.deepStrictEqual(
-                           new Uint8Array(await subtle.digest(algorithm, data)),
-                           expected);
-                       }));
+    if (!getHashes().includes('cshake128')) {
+      await withPoisoned(poisonTypedArrayByteLength(0), common.mustCall(() =>
+        assert.rejects(subtle.digest(algorithm, data), {
+          name: 'NotSupportedError',
+          message: 'Unsupported CShakeParams customization',
+        })));
+    } else {
+      const expected = new Uint8Array(await subtle.digest(algorithm, data));
+      const plain = new Uint8Array(
+        await subtle.digest({ name: 'cSHAKE128', outputLength: 256 }, data));
+      assert.notDeepStrictEqual(expected, plain);
+      await withPoisoned(poisonTypedArrayByteLength(0),
+                         common.mustCall(async () => {
+                           assert.deepStrictEqual(
+                             new Uint8Array(await subtle.digest(algorithm, data)),
+                             expected);
+                         }));
+    }
   }
 }
 
@@ -290,17 +297,17 @@ await withPoisoned(
 // enforceRangeOptions(): [EnforceRange] uses IntegerPart, not round-half-even.
 {
   const key = await subtle.importKey(
-    'raw-secret', new Uint8Array(4), 'PBKDF2', false, ['deriveBits']);
+    'raw-secret', new Uint8Array(32), 'PBKDF2', false, ['deriveBits']);
   const pbkdf2 = (iterations) => subtle.deriveBits({
     name: 'PBKDF2',
     hash: 'SHA-256',
     salt: new Uint8Array(16),
     iterations,
-  }, key, 8);
+  }, key, 112);
 
-  const expected = new Uint8Array(await pbkdf2(1));
+  const expected = new Uint8Array(await pbkdf2(1000));
   await withPoisoned(inherited('clamp', true), common.mustCall(async () => {
-    assert.deepStrictEqual(new Uint8Array(await pbkdf2(1.5)), expected);
+    assert.deepStrictEqual(new Uint8Array(await pbkdf2(1000.5)), expected);
   }));
 }
 

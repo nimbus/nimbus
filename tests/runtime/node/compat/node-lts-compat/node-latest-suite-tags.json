@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "registry_kind": "nimbus_node_latest_suite_tags",
-  "as_of": "2026-09-22",
+  "as_of": "2026-12-14",
   "source_urls": [
     "https://raw.githubusercontent.com/nodejs/Release/main/schedule.json",
     "https://nodejs.org/dist/index.json",
@@ -24,38 +24,38 @@
     {
       "lane": "node22",
       "support_phase": "maintenance_lts",
-      "latest_official_tag": "v22.23.2",
-      "latest_official_tag_object": "490a9fef8f8adcda5a95bd6f96035b05cb43fe5b",
-      "latest_official_commit": "aa4c77582be995286fc6e00aaf530dc7ade102a9",
-      "fixture_corpus_current_tag": "v22.23.2",
-      "fixture_corpus_current_tag_object": "490a9fef8f8adcda5a95bd6f96035b05cb43fe5b",
-      "fixture_corpus_current_commit": "aa4c77582be995286fc6e00aaf530dc7ade102a9",
+      "latest_official_tag": "v22.24.0",
+      "latest_official_tag_object": "603535981f2095fb807efac1b5991f7c0c656e01",
+      "latest_official_commit": "5754ee62fba28312a5b045b28c8007c12431b04e",
+      "fixture_corpus_current_tag": "v22.24.0",
+      "fixture_corpus_current_tag_object": "603535981f2095fb807efac1b5991f7c0c656e01",
+      "fixture_corpus_current_commit": "5754ee62fba28312a5b045b28c8007c12431b04e",
       "fixture_sync_required": false,
-      "intended_sync_command": "python3 scripts/runtime/node/sync.py --lane node22 --upstream-tag v22.23.2 --apply"
+      "intended_sync_command": "python3 scripts/runtime/node/sync.py --lane node22 --upstream-tag v22.24.0 --apply"
     },
     {
       "lane": "node24",
       "support_phase": "active_lts",
-      "latest_official_tag": "v24.21.0",
-      "latest_official_tag_object": "f37d7da830134b5314a14ced553273786a2bb4cd",
-      "latest_official_commit": "955266bfdd854cd280dffd47548673914484e4c0",
-      "fixture_corpus_current_tag": "v24.21.0",
-      "fixture_corpus_current_tag_object": "f37d7da830134b5314a14ced553273786a2bb4cd",
-      "fixture_corpus_current_commit": "955266bfdd854cd280dffd47548673914484e4c0",
+      "latest_official_tag": "v24.24.0",
+      "latest_official_tag_object": "e7b6cdd8fb6247ca395ced01144e34bc4072bb65",
+      "latest_official_commit": "5ce7963b998f5e944b6f18def1dbe23e7e2e164d",
+      "fixture_corpus_current_tag": "v24.24.0",
+      "fixture_corpus_current_tag_object": "e7b6cdd8fb6247ca395ced01144e34bc4072bb65",
+      "fixture_corpus_current_commit": "5ce7963b998f5e944b6f18def1dbe23e7e2e164d",
       "fixture_sync_required": false,
-      "intended_sync_command": "python3 scripts/runtime/node/sync.py --lane node24 --upstream-tag v24.21.0 --apply"
+      "intended_sync_command": "python3 scripts/runtime/node/sync.py --lane node24 --upstream-tag v24.24.0 --apply"
     },
     {
       "lane": "node26",
       "support_phase": "current_non_lts",
-      "latest_official_tag": "v26.10.0",
-      "latest_official_tag_object": "59da6b44a953cf9b45f2591ae80f569ce1ec9da5",
-      "latest_official_commit": "151845ab90d3926ceb36eedf1eade09619c3adc9",
-      "fixture_corpus_current_tag": "v26.10.0",
-      "fixture_corpus_current_tag_object": "59da6b44a953cf9b45f2591ae80f569ce1ec9da5",
-      "fixture_corpus_current_commit": "151845ab90d3926ceb36eedf1eade09619c3adc9",
+      "latest_official_tag": "v26.15.0",
+      "latest_official_tag_object": "62cdb58465fd40145bfcb2deb29dfe75932d5836",
+      "latest_official_commit": "d818f1a89471e73fe9d139b743784b7a9d24224c",
+      "fixture_corpus_current_tag": "v26.15.0",
+      "fixture_corpus_current_tag_object": "62cdb58465fd40145bfcb2deb29dfe75932d5836",
+      "fixture_corpus_current_commit": "d818f1a89471e73fe9d139b743784b7a9d24224c",
       "fixture_sync_required": false,
-      "intended_sync_command": "python3 scripts/runtime/node/sync.py --lane node26 --upstream-tag v26.10.0 --apply"
+      "intended_sync_command": "python3 scripts/runtime/node/sync.py --lane node26 --upstream-tag v26.15.0 --apply"
     }
   ]
 }
