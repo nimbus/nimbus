@@ -72,6 +72,8 @@ printf '%s\n' 'Types: deb' 'URIs: https://dl.google.com/linux/chrome-stable/deb/
   'Suites: stable' 'Components: main' > "${chrome_sources}"
 microsoft_list="${sources_dir}/microsoft-prod.list"
 printf '%s\n' 'deb [arch=amd64,arm64] https://packages.microsoft.com/ubuntu/24.04/prod noble main' > "${microsoft_list}"
+other_list="${sources_dir}/other.list"
+printf '%s\n' 'deb https://example.org/ubuntu noble main' > "${other_list}"
 ubuntu_sources="${sources_dir}/ubuntu.sources"
 printf '%s\n' 'Types: deb' 'URIs: mirror+file:/etc/apt/apt-mirrors.txt' \
   'Suites: noble noble-updates noble-backports' 'Components: main universe restricted multiverse' > "${ubuntu_sources}"
@@ -80,7 +82,8 @@ cp "${ubuntu_sources}" "${ubuntu_sources_expected}"
 bash "${sources_helper}" "${sources_dir}"
 [[ ! -e "${chrome_list}" ]] || fail "Google Chrome .list apt source was not removed"
 [[ ! -e "${chrome_sources}" ]] || fail "Google Chrome deb822 apt source was not removed"
-[[ -e "${microsoft_list}" ]] || fail "unrelated third-party apt source was removed"
+[[ ! -e "${microsoft_list}" ]] || fail "unused Microsoft apt repository still active"
+[[ -e "${other_list}" ]] || fail "unrelated third-party apt source was removed"
 cmp -s "${ubuntu_sources}" "${ubuntu_sources_expected}" || fail "Ubuntu apt source changed"
 
 missing_sources_dir="${fixture_root}/missing.sources.list.d"

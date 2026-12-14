@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Remove third-party apt sources that GitHub-hosted runner images ship but
 # that CI never installs from. The Google Chrome repository on dl.google.com
+# and the Microsoft Ubuntu feed can fail independently of Ubuntu. Chrome
 # intermittently serves a Packages index whose checksum does not match its
 # InRelease file. apt-get update then exits 100 for every job, even though no
 # job installs a package from that repository. The caller owns privilege
@@ -9,7 +10,7 @@
 set -euo pipefail
 
 sources_dir="${1:-/etc/apt/sources.list.d}"
-unused_host_pattern='dl\.google\.com'
+unused_host_pattern='https?://(dl\.google\.com/|packages\.microsoft\.com/ubuntu/)'
 
 if [[ ! -d "${sources_dir}" ]]; then
   exit 0

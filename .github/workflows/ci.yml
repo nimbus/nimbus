@@ -2871,7 +2871,8 @@ jobs:
           # the real DSL, so it is what catches a stanza Homebrew has removed
           # or renamed -- `postflight_steps` on a Homebrew that predates it
           # fails here as "Unexpected method".
-          brew style --cask "${tap_repo}/Casks/nimbus.rb"
+          brew trust --cask nimbusci/cask-lint/nimbus
+          brew style --cask nimbusci/cask-lint/nimbus
           brew audit --cask --strict nimbusci/cask-lint/nimbus
 
 # PW2: Coverage moved to .github/workflows/coverage.yml.
