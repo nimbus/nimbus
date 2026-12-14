@@ -37,6 +37,8 @@ jobs:
         uses: ./.github/actions/setup-rust-cached
         with:
           shared-key: node-compat-rust-corpus-ubuntu-stable-no-bin-v2
+          consume-prebuilt-v8: release
+          github-token: ${{ github.token }}
           googlesource-cookie: ${{ secrets.GOOGLESOURCE_COOKIE }}
           # CC10: this slot does not save. GitHub applies a 10 GiB
           # least-recently-used cap to the whole repository. Measured on
@@ -265,6 +267,8 @@ jobs:
         uses: ./.github/actions/setup-rust-cached
         with:
           shared-key: node-compat-nightly-ubuntu-stable-no-bin-v2
+          consume-prebuilt-v8: release
+          github-token: ${{ github.token }}
           googlesource-cookie: ${{ secrets.GOOGLESOURCE_COOKIE }}
 
       - name: Set up Node.js 22 for seeded slices and canaries

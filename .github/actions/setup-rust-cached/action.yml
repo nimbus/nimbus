@@ -498,7 +498,14 @@ runs:
             sleep $(( attempt * 5 ))
           done
           if [[ "${download_ok}" != "1" ]]; then
-            fail "could not download canonical assets from ${NIMBUS_PREBUILT_V8_RELEASE_REPO}@${NIMBUS_PREBUILT_V8_RELEASE_TAG} after 3 attempts."
+            # Request fresh public redirects if the release API returned a
+            # stale signed URL. Both files still require the committed digests.
+            base="https://github.com/${NIMBUS_PREBUILT_V8_RELEASE_REPO}/releases/download/${NIMBUS_PREBUILT_V8_RELEASE_TAG}"
+            for asset in "${ARCHIVE_GZ_NAME}" "${BINDING_NAME}"; do
+              curl --fail --silent --show-error --location --proto '=https' \
+                --connect-timeout 15 --max-time 180 --retry 2 --retry-max-time 240 \
+                --output "${mirror_dir}/${asset}" "${base}/${asset}?run=${GITHUB_RUN_ID}&attempt=${GITHUB_RUN_ATTEMPT}"
+            done
           fi
           verify_downloaded_assets
         fi
