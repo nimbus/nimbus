@@ -11,6 +11,7 @@ use crate::{RuntimeCompatibilityTarget, RuntimeLimits};
 
 mod supplementary_batches;
 
+include!("fixture_paths.rs");
 include!("corpus_baseline.rs");
 include!("batches.rs");
 include!("batch_declarations.rs");
@@ -495,7 +496,7 @@ impl NodeCompatBatchEntry {
             NodeCompatLane::Node22 => self.node22_fixture_source_path.map(Cow::Borrowed),
             NodeCompatLane::Node24 => self.node24_fixture_source_path.map(Cow::Borrowed),
             NodeCompatLane::Node26 => {
-                let fixture_source_path = format!("node26/{}", self.test_relative_path);
+                let fixture_source_path = lane_fixture_source("node26", self.test_relative_path);
                 if node_compat_fixture_root()
                     .join(&fixture_source_path)
                     .is_file()
@@ -525,22 +526,12 @@ impl NodeCompatBatchEntry {
     }
 }
 
-fn node_compat_fixture_root() -> PathBuf {
-    runtime_crate_root().join("src/runtime/tests/node_compat_fixtures")
-}
-
 fn node_compat_repo_root() -> PathBuf {
     runtime_crate_root()
         .parent()
         .and_then(Path::parent)
         .expect("nimbus-runtime should live under crates/")
         .to_path_buf()
-}
-
-fn runtime_crate_root() -> PathBuf {
-    std::env::var_os("CARGO_MANIFEST_DIR")
-        .map(PathBuf::from)
-        .expect("CARGO_MANIFEST_DIR should be set by Cargo/nextest for nimbus-runtime tests")
 }
 
 fn duration_millis_u64(duration: Duration) -> u64 {
@@ -3850,7 +3841,7 @@ fn run_node_compat_watchpoint_batch(
 
     for test_relative_path in fixture_paths {
         eprintln!("node_compat {batch_name} {lane_name} -> {test_relative_path}");
-        let fixture_source_path = format!("{lane_name}/{test_relative_path}");
+        let fixture_source_path = lane_fixture_source(lane_name, test_relative_path);
         let snapshot = NodeCompatHostProcessSnapshot::capture();
         let execution = panic::catch_unwind(AssertUnwindSafe(|| {
             run_node_compat_watchpoint_for_lane(
@@ -3900,7 +3891,7 @@ fn run_node_compat_watchpoint_path_batch_with_lane_extra_dirs(
     );
     for test_relative_path in fixture_paths {
         eprintln!("node_compat {batch_name} {lane_name} -> {test_relative_path}");
-        let fixture_source_path = format!("{lane_name}/{test_relative_path}");
+        let fixture_source_path = lane_fixture_source(lane_name, test_relative_path);
         let snapshot = NodeCompatHostProcessSnapshot::capture();
         let execution = panic::catch_unwind(AssertUnwindSafe(|| {
             execute_manifested_node_compat_test_with_lane_extra_dirs(
