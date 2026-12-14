@@ -71,7 +71,7 @@
       "major": 24,
       "lane_name": "node24",
       "runtime_compatibility_target": "Node24",
-      "support_phase": "active_lts",
+      "support_phase": "maintenance_lts",
       "codename": "Krypton",
       "release_name": "node",
       "upstream_version": "24.24.0",
@@ -90,8 +90,8 @@
       "major": 26,
       "lane_name": "node26",
       "runtime_compatibility_target": "Node26",
-      "support_phase": "current_non_lts",
-      "codename": null,
+      "support_phase": "active_lts",
+      "codename": "Lithium",
       "release_name": "node",
       "upstream_version": "26.15.0",
       "upstream_tag": "v26.15.0",
@@ -103,7 +103,7 @@
       "maintenance_start": "2027-10-20",
       "eol_date": "2029-04-30",
       "product_default": false,
-      "evidence_policy": "current_non_lts_lane_local_evidence_until_lts_promotion"
+      "evidence_policy": "current_line_lane_local_evidence_until_lts_promotion"
     }
   ]
 }

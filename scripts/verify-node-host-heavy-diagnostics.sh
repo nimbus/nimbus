@@ -70,7 +70,7 @@ supported_lane_set = set(supported_lanes)
 current_lanes = {
     lane["lane_name"]
     for lane in lane_registry["lanes"]
-    if lane["support_phase"] == "current_non_lts"
+    if lane["evidence_policy"] == "current_line_lane_local_evidence_until_lts_promotion"
 }
 if supported_lanes == ["node22", "node24"] and current_lanes == {"node26"}:
     note_pass("Supported lanes are Node22/Node24 and Current lane is Node26")

@@ -124,9 +124,9 @@ supported_lanes = [
 ]
 supported_lane_set = set(supported_lanes)
 if supported_lanes == ["node22", "node24"]:
-    note_pass("Supported active-LTS lane set is node22 and node24")
+    note_pass("Supported LTS lane set is node22 and node24")
 else:
-    note_fail(f"Unexpected supported active-LTS lanes: {supported_lanes}")
+    note_fail(f"Unexpected supported LTS lanes: {supported_lanes}")
 
 required_oracle_lanes = [
     lane["lane_name"]
@@ -134,7 +134,7 @@ required_oracle_lanes = [
     if lane["evidence_policy"]
     in {
         "supported_lts_lane_local_evidence",
-        "current_non_lts_lane_local_evidence_until_lts_promotion",
+        "current_line_lane_local_evidence_until_lts_promotion",
     }
 ]
 required_oracle_lane_set = set(required_oracle_lanes)

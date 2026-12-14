@@ -35,7 +35,7 @@
     },
     {
       "lane": "node24",
-      "support_phase": "active_lts",
+      "support_phase": "maintenance_lts",
       "latest_official_tag": "v24.24.0",
       "latest_official_tag_object": "e7b6cdd8fb6247ca395ced01144e34bc4072bb65",
       "latest_official_commit": "5ce7963b998f5e944b6f18def1dbe23e7e2e164d",
@@ -47,7 +47,7 @@
     },
     {
       "lane": "node26",
-      "support_phase": "current_non_lts",
+      "support_phase": "active_lts",
       "latest_official_tag": "v26.15.0",
       "latest_official_tag_object": "62cdb58465fd40145bfcb2deb29dfe75932d5836",
       "latest_official_commit": "d818f1a89471e73fe9d139b743784b7a9d24224c",

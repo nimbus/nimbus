@@ -21,8 +21,8 @@ lifecycle changes before public docs move.
 Future changes to release metadata must update this proof because the verifier
 requires these digest markers:
 
-- tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: ba78ba59de09f3de0f423c5c51cba025526148a4d0d0a217c215e8538f1b15c4
-- tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 8cad4c929abb3a396d702fcd31ee43105b675172518d67673bc8f9e6ab5724bf
+- tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: 31f2db93abf9732a45fa810ecf0938611277eee36946488c3e0e9a8f3bfca5df
+- tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 98222a7749ffbf6d30e60b95d0d0d60cba074a1a8f9b1b99084db9c83cd6be6f
 
 ## Files Changed
 

@@ -114,7 +114,7 @@ def evidence_policy_label(policy: str) -> str:
     labels = {
         "legacy_grace_regression_only": "legacy-grace regression only",
         "supported_lts_lane_local_evidence": "lane-local LTS evidence",
-        "current_non_lts_lane_local_evidence_until_lts_promotion": "Current non-LTS; promote to LTS support only after LTS and lane-local evidence",
+        "current_line_lane_local_evidence_until_lts_promotion": "Current line pending lane-specific evidence for LTS support",
     }
     return labels.get(policy, policy.replace("_", " "))
 
@@ -139,6 +139,8 @@ def public_lane_role_label(lane: dict[str, Any], registry: dict[str, dict[str, A
         return f"Product default; {support_phase_label(str(support_phase))}"
     if support_phase == "eol_legacy":
         return "Legacy grace; EOL"
+    if metadata.get("evidence_policy") == "current_line_lane_local_evidence_until_lts_promotion":
+        return "Current line pending Nimbus LTS support"
     if support_phase in {"maintenance_lts", "active_lts"}:
         return f"Supported; {support_phase_label(str(support_phase))}"
     return role_label(str(lane.get("lane_role", "")))
@@ -291,7 +293,7 @@ def version_support_lines(
             "Product default is a routing default, not an evidence priority.",
             "Node22 and Node24 are supported LTS targets with lane-local evidence.",
             "Node20 remains selectable as legacy-grace regression coverage, but it is not active enterprise LTS support.",
-            "Node26 is Current/non-LTS compatibility evidence and is not enterprise LTS support until Node itself enters LTS and supported-LTS gates pass.",
+            "Node 26 has entered Active LTS upstream. Nimbus still requires lane-specific evidence for enterprise LTS support.",
             "",
         ]
     )
@@ -346,7 +348,7 @@ def default_support_posture_lines(posture: dict[str, Any]) -> list[str]:
         [
             "",
             "Node24 remains the product-default routing target, but the well-supported default label is gated on NDS closeout. Until Node22 and Node24 are green for the V8-isolate-required surface, these generated counts are the public contract.",
-            "Node26 is Current/non-LTS observation evidence and is shown separately from supported LTS claims.",
+            "Nimbus reports Node 26 results separately until the LTS support checks pass.",
             "",
         ]
     )
@@ -488,7 +490,7 @@ def package_reference_lines(
             "- HTTP SDKs and Convex-compatible `\"use node\"` actions are supported only where Application canaries pass on Node22 and Node24.",
             "- Tooling packages are local-development or build-time evidence unless their row explicitly says Application support.",
             "- Native addons, package-owned binaries, child-process tools, and raw server listeners require service/microVM routing in production.",
-            "- The generated evidence pages show lane-local results for Node26 Current/non-LTS separately from supported-LTS claims.",
+            "- The generated evidence pages show lane-local results for Node 26 separately from supported-LTS claims.",
         ]
     )
     return lines
@@ -517,7 +519,7 @@ def compatibility_lines(
         "- Node24 is the product-default compatibility target, but the well-supported default label is held until NDS closeout proves the required surface.",
         "- Node22 and Node24 are supported LTS targets with lane-local evidence.",
         "- Node20 remains selectable as legacy-grace regression coverage, but it is not active enterprise LTS support.",
-        "- Node26 is selectable as Current/non-LTS compatibility, but it is not a supported LTS lane or product default.",
+        "- Node 26 is selectable for compatibility testing. Nimbus keeps Node 24 as the default.",
         "- Product default is a routing default, not an evidence priority.",
         "- Node target selection does not grant ambient host access. Runtime permission mode and explicit grants remain separate from Node compatibility target.",
         "- Convex-compatible `\"use node\"` action modules can select Node20, Node22, Node24, or Node26 through `convex.json`.",

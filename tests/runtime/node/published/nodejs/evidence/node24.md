@@ -4,8 +4,8 @@ This page is generated from the checked-in Node compatibility evidence snapshots
 
 ## Summary
 
-- role: `Product default; Active LTS`
-- support phase: `Active LTS`
+- role: `Product default; Maintenance LTS`
+- support phase: `Maintenance LTS`
 - product default: `yes`
 - evidence policy: `lane-local LTS evidence`
 - upstream fixture line: `v24.21.0`

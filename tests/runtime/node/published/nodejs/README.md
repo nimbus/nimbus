@@ -1,9 +1,9 @@
 # Node.js Runtime
 
 Nimbus supports a Node.js-compatible runtime for code that intentionally opts
-into Node APIs. Node24 is the product default and active LTS target, Node22 is
-a supported Maintenance LTS peer, Node26 is a Current/non-LTS compatibility
-target, and Node20 remains
+into Node APIs. Node24 is the product default. Node22 and Node24 are in
+Maintenance LTS. Node26 has entered Active LTS upstream and remains a
+compatibility target in Nimbus. Node20 remains
 selectable only as legacy-grace regression coverage after its 2026-04-30 EOL.
 
 This is a measured compatibility surface, not a blanket claim that every Node
@@ -57,8 +57,8 @@ import nodeFs from "node:fs";
 | --- | --- | --- | --- |
 | Node20 | Legacy-grace selectable target; EOL | `v20.20.2` | [Compatibility](compatibility.md) |
 | Node22 | Supported Maintenance LTS | `v22.23.2` | [Compatibility](compatibility.md) |
-| Node24 | Product default; Active LTS | `v24.21.0` | [Compatibility](compatibility.md) |
-| Node26 | Current/non-LTS compatibility target | `v26.10.0` | [Compatibility](compatibility.md) |
+| Node24 | Product default (Maintenance LTS) | `v24.21.0` | [Compatibility](compatibility.md) |
+| Node26 | compatibility target pending LTS support | `v26.10.0` | [Compatibility](compatibility.md) |
 
 Product default is a routing default, not an evidence priority. Current lane
 support phase, release metadata, and evidence policy come from

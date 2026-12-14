@@ -60,21 +60,21 @@
       "product_default": true,
       "release_train_role": "product_default",
       "runtime_compatibility_target": "Node24",
-      "support_phase": "active_lts",
+      "support_phase": "maintenance_lts",
       "upstream_tag": "v24.24.0"
     },
     {
       "dashboard_lane_role": "current",
-      "evidence_policy": "current_non_lts_lane_local_evidence_until_lts_promotion",
+      "evidence_policy": "current_line_lane_local_evidence_until_lts_promotion",
       "fixture_corpus_current_tag": "v26.15.0",
       "fixture_sync_required": false,
       "lane": "node26",
       "latest_official_tag": "v26.15.0",
       "major": 26,
       "product_default": false,
-      "release_train_role": "current_non_lts",
+      "release_train_role": "current_line",
       "runtime_compatibility_target": "Node26",
-      "support_phase": "current_non_lts",
+      "support_phase": "active_lts",
       "upstream_tag": "v26.15.0"
     }
   ],
@@ -89,8 +89,8 @@
     "proof_readme": "tests/runtime/node/compat/provenance/README.md",
     "proof_readme_lists_artifact": true,
     "required_digest_markers": [
-      "tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: ba78ba59de09f3de0f423c5c51cba025526148a4d0d0a217c215e8538f1b15c4",
-      "tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 8cad4c929abb3a396d702fcd31ee43105b675172518d67673bc8f9e6ab5724bf"
+      "tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: 31f2db93abf9732a45fa810ecf0938611277eee36946488c3e0e9a8f3bfca5df",
+      "tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 98222a7749ffbf6d30e60b95d0d0d60cba074a1a8f9b1b99084db9c83cd6be6f"
     ]
   },
   "report_kind": "nimbus_node_release_train",
@@ -98,11 +98,11 @@
   "source_digests": [
     {
       "path": "tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json",
-      "sha256": "ba78ba59de09f3de0f423c5c51cba025526148a4d0d0a217c215e8538f1b15c4"
+      "sha256": "31f2db93abf9732a45fa810ecf0938611277eee36946488c3e0e9a8f3bfca5df"
     },
     {
       "path": "tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json",
-      "sha256": "8cad4c929abb3a396d702fcd31ee43105b675172518d67673bc8f9e6ab5724bf"
+      "sha256": "98222a7749ffbf6d30e60b95d0d0d60cba074a1a8f9b1b99084db9c83cd6be6f"
     },
     {
       "path": "tests/runtime/node/compat/node-compat-evidence/latest/status-summary.json",

@@ -4,10 +4,10 @@ This page is generated from the checked-in Node compatibility evidence snapshots
 
 ## Summary
 
-- role: `Current`
-- support phase: `Current non-LTS`
+- role: `Current line pending Nimbus LTS support`
+- support phase: `Active LTS`
 - product default: `no`
-- evidence policy: `Current non-LTS; promote to LTS support only after LTS and lane-local evidence`
+- evidence policy: `Current line pending lane-specific evidence for LTS support`
 - upstream fixture line: `v26.10.0`
 - runtime execution target: `Node26`
 - vendored official fixtures: `6201`

@@ -14,8 +14,8 @@ metadata changes.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `node20` | `legacy_grace` | `eol_legacy` | `no` | `v20.20.2` | `v20.20.2` | `no` | `legacy` |
 | `node22` | `supported_lts` | `maintenance_lts` | `no` | `v22.24.0` | `v22.24.0` | `no` | `supported` |
-| `node24` | `product_default` | `active_lts` | `yes` | `v24.24.0` | `v24.24.0` | `no` | `default` |
-| `node26` | `current_non_lts` | `current_non_lts` | `no` | `v26.15.0` | `v26.15.0` | `no` | `current` |
+| `node24` | `product_default` | `maintenance_lts` | `yes` | `v24.24.0` | `v24.24.0` | `no` | `default` |
+| `node26` | `current_line` | `active_lts` | `no` | `v26.15.0` | `v26.15.0` | `no` | `current` |
 
 ## Dashboard Separation
 
@@ -29,8 +29,8 @@ and Node26 remains Current/non-LTS until LTS promotion gates pass.
 
 ## Source Digests
 
-- `tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json` sha256: `ba78ba59de09f3de0f423c5c51cba025526148a4d0d0a217c215e8538f1b15c4`
-- `tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json` sha256: `8cad4c929abb3a396d702fcd31ee43105b675172518d67673bc8f9e6ab5724bf`
+- `tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json` sha256: `31f2db93abf9732a45fa810ecf0938611277eee36946488c3e0e9a8f3bfca5df`
+- `tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json` sha256: `98222a7749ffbf6d30e60b95d0d0d60cba074a1a8f9b1b99084db9c83cd6be6f`
 - `tests/runtime/node/compat/node-compat-evidence/latest/status-summary.json` sha256: `989f86e032860d1ed7db9f738f9ab255dc853f5fff2858f268b538b4c7bcbb6f`
 - `tests/runtime/node/compat/node-compat-evidence/latest/dashboard-summary.json` sha256: `7761c45d2c72f629de21478afb5926e4258dd430644564b92591d89c2264c7cd`
 
@@ -40,8 +40,8 @@ and Node26 remains Current/non-LTS until LTS promotion gates pass.
 - proof file present: `yes`
 - proof README lists artifact: `yes`
 - required digest markers:
-  - `tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: ba78ba59de09f3de0f423c5c51cba025526148a4d0d0a217c215e8538f1b15c4`
-  - `tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 8cad4c929abb3a396d702fcd31ee43105b675172518d67673bc8f9e6ab5724bf`
+  - `tests/runtime/node/compat/node-lts-compat/node-lts-lanes.json sha256: 31f2db93abf9732a45fa810ecf0938611277eee36946488c3e0e9a8f3bfca5df`
+  - `tests/runtime/node/compat/node-lts-compat/node-latest-suite-tags.json sha256: 98222a7749ffbf6d30e60b95d0d0d60cba074a1a8f9b1b99084db9c83cd6be6f`
 - missing digest markers: `none`
 
 ## Drift
